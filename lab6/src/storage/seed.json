@@ -1,0 +1,200 @@
+{
+  "classes": [
+    {
+      "id": 1,
+      "title": "Йога",
+      "type": "group",
+      "trainerId": 1,
+      "capacity": 6,
+      "description": "Мягкая практика дыхания, баланса и подвижности."
+    },
+    {
+      "id": 2,
+      "title": "Функциональная тренировка",
+      "type": "group",
+      "trainerId": 2,
+      "capacity": 2,
+      "description": "Групповая тренировка на развитие силы и выносливости."
+    },
+    {
+      "id": 3,
+      "title": "Пилатес",
+      "type": "group",
+      "trainerId": 3,
+      "capacity": 10,
+      "description": "Упражнения для укрепления мышц корпуса и улучшения осанки."
+    },
+    {
+      "id": 4,
+      "title": "Силовая тренировка",
+      "type": "group",
+      "trainerId": 2,
+      "capacity": 2,
+      "description": "Базовые силовые упражнения под руководством тренера."
+    },
+    {
+      "id": 5,
+      "title": "Здоровая спина",
+      "type": "individual",
+      "trainerId": 3,
+      "capacity": 1,
+      "description": "Индивидуальная работа над подвижностью и осанкой."
+    },
+    {
+      "id": 6,
+      "title": "Стретчинг",
+      "type": "group",
+      "trainerId": 3,
+      "capacity": 8,
+      "description": "Занятие на гибкость и спокойное восстановление."
+    }
+  ],
+  "schedule": [
+    {
+      "id": 1,
+      "classId": 1,
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "room": "Зал 2",
+      "status": "active",
+      "dayOffset": 0
+    },
+    {
+      "id": 2,
+      "classId": 2,
+      "startTime": "11:30",
+      "endTime": "12:30",
+      "room": "Зал 1",
+      "status": "active",
+      "dayOffset": 1
+    },
+    {
+      "id": 3,
+      "classId": 3,
+      "startTime": "15:00",
+      "endTime": "16:00",
+      "room": "Зал 3",
+      "status": "active",
+      "dayOffset": 0
+    },
+    {
+      "id": 4,
+      "classId": 4,
+      "startTime": "18:30",
+      "endTime": "19:30",
+      "room": "Зал 1",
+      "status": "active",
+      "dayOffset": 1
+    },
+    {
+      "id": 5,
+      "classId": 5,
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "room": "Зал 3",
+      "status": "active",
+      "dayOffset": 1
+    },
+    {
+      "id": 6,
+      "classId": 6,
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "room": "Зал 3",
+      "status": "done",
+      "dayOffset": -1
+    }
+  ],
+  "trainers": [
+    {
+      "id": 1,
+      "name": "Анна Смирнова",
+      "specialty": "Йога"
+    },
+    {
+      "id": 2,
+      "name": "Илья Орлов",
+      "specialty": "Функциональные и силовые тренировки"
+    },
+    {
+      "id": 3,
+      "name": "Мария Котова",
+      "specialty": "Пилатес и стретчинг"
+    }
+  ],
+  "clients": [
+    {
+      "id": 1,
+      "name": "Алексей Соколов",
+      "email": "alex@example.test",
+      "phone": "+7 900 000-00-01"
+    },
+    {
+      "id": 2,
+      "name": "Вера Петрова",
+      "email": "vera@example.test",
+      "phone": "+7 900 000-00-02"
+    },
+    {
+      "id": 3,
+      "name": "Ольга Лебедева"
+    },
+    {
+      "id": 4,
+      "name": "Денис Крылов"
+    }
+  ],
+  "memberships": [
+    {
+      "id": 1,
+      "clientId": 1,
+      "type": "Безлимитный",
+      "status": "active",
+      "price": 3500,
+      "startOffset": -20,
+      "endOffset": 20
+    },
+    {
+      "id": 2,
+      "clientId": 2,
+      "type": "Групповые тренировки",
+      "status": "expired",
+      "price": 2400,
+      "startOffset": -31,
+      "endOffset": -1
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "clientId": 3,
+      "classId": 2,
+      "status": "confirmed",
+      "dayOffset": -2
+    },
+    {
+      "id": 2,
+      "clientId": 3,
+      "classId": 4,
+      "status": "confirmed",
+      "dayOffset": -2
+    },
+    {
+      "id": 3,
+      "clientId": 4,
+      "classId": 4,
+      "status": "confirmed",
+      "dayOffset": -2
+    },
+    {
+      "id": 4,
+      "clientId": 1,
+      "classId": 6,
+      "status": "confirmed",
+      "dayOffset": -3
+    }
+  ],
+  "nextClassId": 7,
+  "nextScheduleId": 7,
+  "nextBookingId": 5
+}
