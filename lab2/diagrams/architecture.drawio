@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="architecture" name="Page-1">
+    <mxGraphModel dx="1362" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="users" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="Пользователи&#xa;Клиент / Тренер / Администратор" vertex="1">
+          <mxGeometry height="90" width="210" x="20" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="frontend" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="Веб-интерфейс&#xa;(Frontend)" vertex="1">
+          <mxGeometry height="110" width="210" x="340" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="backend" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="Серверная часть&#xa;(Backend / API)" vertex="1">
+          <mxGeometry height="110" width="220" x="650" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fontSize=17;boundedLbl=1;backgroundOutline=1;" value="База данных" vertex="1">
+          <mxGeometry height="110" width="180" x="950" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="Аутентификация&#xa;и авторизация" vertex="1">
+          <mxGeometry height="100" width="200" x="1100" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="notify" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="Сервис уведомлений" vertex="1">
+          <mxGeometry height="100" width="200" x="970" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="email" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" value="Внешний почтовый сервис" vertex="1">
+          <mxGeometry height="100" width="220" x="960" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="users" style="endArrow=block;html=1;fontSize=14;" target="frontend" value="HTTP/HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="frontend" style="endArrow=block;html=1;fontSize=14;" target="backend" value="HTTP/JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="backend" style="endArrow=block;html=1;fontSize=14;" target="db" value="SQL">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="backend" style="endArrow=block;html=1;fontSize=14;" target="auth" value="Проверка пользователя и прав">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="backend" style="endArrow=block;html=1;fontSize=14;" target="notify" value="Событие / данные уведомления">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="notify" style="endArrow=block;html=1;fontSize=14;" target="email" value="SMTP / API">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

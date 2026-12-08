@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расписание занятий · Ритм</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">Р</span> РИТМ <span class="brand-label">Фитнес-центр</span></div>
+      <nav id="navigation" aria-label="Разделы">
+        <button type="button" data-page="schedule" aria-current="page">Расписание</button>
+        <button type="button" data-page="bookings">Мои записи</button>
+        <button type="button" data-page="membership">Абонемент</button>
+      </nav>
+      <label class="role-control">Учебный профиль
+        <select id="role-select">
+          <option value="client">Клиент · активный абонемент</option>
+          <option value="expired">Клиент · истёкший абонемент</option>
+          <option value="trainer">Тренер · Илья Орлов</option>
+          <option value="admin">Администратор</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section id="schedule-page" aria-labelledby="schedule-heading">
+      <div class="page-heading section-heading">
+        <h1 id="schedule-heading" tabindex="-1">Расписание занятий</h1>
+        <button type="button" id="new-class" class="primary" hidden>Новое занятие</button>
+      </div>
+      <div class="toolbar">
+        <div class="day-buttons" aria-label="Быстрый выбор даты">
+          <button type="button" data-day="0" class="secondary">Сегодня</button>
+          <button type="button" data-day="1" class="secondary">Завтра</button>
+        </div>
+        <label>Дата <input id="date-filter" type="date"></label>
+        <label>Тип занятия
+          <select id="type-filter">
+            <option value="">Все типы</option><option value="group">Групповое</option><option value="individual">Индивидуальное</option>
+          </select>
+        </label>
+        <label>Статус
+          <select id="status-filter">
+            <option value="">Все статусы</option><option value="active">Активно</option><option value="done">Проведено</option>
+          </select>
+        </label>
+        <label class="search-control">Поиск
+          <input id="search-input" type="search" placeholder="Название, тренер или зал">
+        </label>
+        <button type="button" id="refresh-button" class="secondary">Загрузить с сервера</button>
+      </div>
+      <p id="info" class="message" role="status">Подготовка к загрузке…</p>
+      <ul id="lesson-body" class="schedule-list" aria-label="Список занятий" hidden></ul>
+      <p class="counter">Занятий в списке <strong id="counter">0</strong></p>
+    </section>
+
+    <section id="detail-page" hidden aria-labelledby="detail-title">
+      <button type="button" class="back-button secondary">← Назад к расписанию</button>
+      <h1 class="section-title" id="detail-title" tabindex="-1">Карточка занятия</h1>
+      <p id="detail-message" class="message" role="status" hidden></p>
+      <div class="detail-layout">
+        <div class="card">
+          <dl id="detail-list"></dl>
+          <h2 class="description-title">Описание</h2>
+          <p id="detail-description"></p>
+        </div>
+        <aside id="booking-panel" class="card">
+          <h2 id="booking-heading">Запись на занятие</h2>
+          <div id="detail-membership"></div>
+          <p id="detail-seats"></p>
+          <button type="button" class="primary" id="booking-action">Записаться</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="bookings-page" hidden aria-labelledby="bookings-title">
+      <h1 class="page-heading" id="bookings-title" tabindex="-1">Мои записи</h1>
+      <div class="day-buttons">
+        <button type="button" data-bookings="upcoming" class="secondary" aria-pressed="true">Предстоящие</button>
+        <button type="button" data-bookings="past" class="secondary" aria-pressed="false">Прошедшие</button>
+      </div>
+      <p id="bookings-message" class="message" role="status" hidden></p>
+      <ul id="bookings-list" class="schedule-list" aria-label="Записи клиента"></ul>
+    </section>
+
+    <section id="membership-page" hidden aria-labelledby="membership-title">
+      <h1 class="page-heading" id="membership-title" tabindex="-1">Профиль и абонемент</h1>
+      <p id="membership-message" class="message" role="status" hidden></p>
+      <div id="membership-panels" class="profile-layout" hidden>
+        <div class="card"><h2>Профиль клиента</h2><dl id="profile-list"></dl></div>
+        <div class="card"><h2>Абонемент</h2><dl id="membership-list"></dl></div>
+      </div>
+    </section>
+
+    <section id="editor-page" hidden aria-labelledby="editor-heading">
+      <h1 id="editor-heading" class="page-heading" tabindex="-1">Новое занятие</h1>
+      <div class="card">
+        <p id="editor-message" class="message" role="status" hidden></p>
+        <form id="lesson-form" novalidate>
+          <fieldset id="form-fields">
+            <div class="form-grid">
+              <label>Название <input id="lesson-title" name="title" maxlength="80" required aria-describedby="error-title"></label>
+              <label>Тип <select name="type"><option value="group">Групповое</option><option value="individual">Индивидуальное</option></select></label>
+              <p class="field-error" id="error-title" role="status" hidden></p>
+              <label>Тренер <select name="trainerId"><option value="1">Анна Смирнова</option><option value="2">Илья Орлов</option><option value="3">Мария Котова</option></select></label>
+              <label>Дата <input name="date" type="date" required></label>
+              <label>Начало <input name="startTime" type="time" required></label>
+              <label>Окончание <input name="endTime" type="time" required></label>
+              <label>Зал <select name="room"><option>Зал 1</option><option>Зал 2</option><option>Зал 3</option></select></label>
+              <label>Вместимость <input name="capacity" type="number" min="1" max="100" value="10" required></label>
+              <label>Статус <select name="status"><option value="active">Активно</option><option value="done">Проведено</option></select></label>
+              <label class="description-field">Описание <textarea name="description" rows="3" maxlength="500" required></textarea></label>
+            </div>
+            <div class="form-buttons">
+              <button type="submit" class="primary">Сохранить</button>
+              <button type="button" class="back-button secondary">Отмена</button>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/mock-data.js"></script>
+  <script src="js/mock-api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

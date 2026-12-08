@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="fitness-subject-area" name="Page-1">
+    <mxGraphModel dx="1362" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="Клиент" vertex="1">
+          <mxGeometry height="70" width="180" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="membership" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="Абонемент" vertex="1">
+          <mxGeometry height="70" width="180" x="60" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="booking" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="Запись на занятие" vertex="1">
+          <mxGeometry height="70" width="220" x="330" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="class" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="Занятие" vertex="1">
+          <mxGeometry height="70" width="180" x="670" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="trainer" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="Тренер" vertex="1">
+          <mxGeometry height="70" width="180" x="830" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="schedule" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=18;" value="Расписание" vertex="1">
+          <mxGeometry height="70" width="180" x="970" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fontSize=14;" target="membership" value="имеет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fontSize=14;" target="booking" value="создает">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="booking" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fontSize=14;" target="class" value="относится к">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="trainer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fontSize=14;" target="class" value="проводит">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="class" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fontSize=14;" target="schedule" value="включается в">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="membership" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;fontSize=14;" target="class" value="предоставляет доступ к">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

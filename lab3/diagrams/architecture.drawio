@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="arch" name="Architecture">
+    <mxGraphModel dx="1362" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="u" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;" value="Пользователи&#xa;Клиент / Тренер / Администратор" vertex="1">
+          <mxGeometry height="90" width="230" x="440" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="f" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;" value="Frontend&#xa;Веб-интерфейс" vertex="1">
+          <mxGeometry height="90" width="220" x="445" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;" value="REST API / Controllers" vertex="1">
+          <mxGeometry height="65" width="220" x="450" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;" value="Auth Service" vertex="1">
+          <mxGeometry height="65" width="170" x="210" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="book" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=2;" value="Booking Service&#xa;абонемент / места / дубли" vertex="1">
+          <mxGeometry height="90" width="200" x="750" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="serv" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;" value="Другие Services&#xa;расписание / абонементы / занятия" vertex="1">
+          <mxGeometry height="80" width="260" x="435" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;" value="Repositories" vertex="1">
+          <mxGeometry height="65" width="180" x="590" y="623" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fontSize=16;boundedLbl=1;backgroundOutline=1;" value="Database" vertex="1">
+          <mxGeometry height="100" width="160" x="600" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="n" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=15;" value="Notification Service" vertex="1">
+          <mxGeometry height="70" width="200" x="1060" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="u" style="endArrow=block;html=1;" target="f" value="HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="f" style="endArrow=block;html=1;" target="api" value="HTTP/JSON">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="api" style="endArrow=block;html=1;" target="auth" value="проверка">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="api" style="endArrow=block;html=1;" target="book" value="запись">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="api" style="endArrow=block;html=1;" target="serv" value="бизнес-логика">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="book" style="endArrow=block;html=1;" target="repo" value="данные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="serv" style="endArrow=block;html=1;" target="repo" value="данные">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="repo" style="endArrow=block;html=1;" target="db" value="SQL / транзакции">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="book" style="endArrow=block;html=1;" target="n" value="booking.created">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
