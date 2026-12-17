@@ -1,0 +1,87 @@
+@startuml
+!pragma layout smetana
+left to right direction
+hide circle
+skinparam linetype ortho
+skinparam shadowing false
+skinparam backgroundColor #FFFFFF
+skinparam ArrowColor #38665F
+skinparam entityBackgroundColor #F1F8F6
+skinparam entityBorderColor #39766B
+title Ритм · ER-диаграмма базы данных
+entity trainers {
+  * id : integer <<PK>>
+  --
+  * name : varchar(100)
+  * specialty : varchar(150)
+}
+entity clients {
+  * id : integer <<PK>>
+  --
+  * name : varchar(100)
+  * email : varchar(254) <<UQ lower>>
+  * phone : varchar(25)
+}
+entity client_profiles {
+  * client_id : integer <<PK, FK>>
+  --
+  birth_date : date
+  note : varchar(300)
+}
+entity classes {
+  * id : integer <<PK>>
+  --
+  * trainer_id : integer <<FK>>
+  * title : varchar(80)
+  * type : varchar(10)
+  * capacity : smallint
+  * description : varchar(500)
+}
+entity schedule {
+  * id : integer <<PK>>
+  --
+  * class_id : integer <<FK, UQ>>
+  * class_date : date
+  * start_time : time
+  * end_time : time
+  * room : varchar(15)
+  * status : varchar(8)
+}
+entity memberships {
+  * id : integer <<PK>>
+  --
+  * client_id : integer <<FK>>
+  * type : varchar(100)
+  * status : varchar(10)
+  * price : numeric(12,2)
+  * start_date : date
+  * end_date : date
+}
+entity bookings {
+  * id : integer <<PK>>
+  --
+  * client_id : integer <<FK>>
+  * class_id : integer <<FK>>
+  membership_id : integer <<FK>>
+  * status : varchar(10)
+  * created_at : timestamptz
+}
+entity tags {
+  * id : integer <<PK>>
+  --
+  * name : varchar(60) <<UQ>>
+}
+entity class_tags {
+  * class_id : integer <<PK, FK>>
+  * tag_id : integer <<PK, FK>>
+}
+trainers ||--o{ classes : RESTRICT
+classes ||--o| schedule : CASCADE
+clients ||--o| client_profiles : CASCADE
+clients ||--o{ memberships : RESTRICT
+clients ||--o{ bookings : RESTRICT
+classes ||--o{ bookings : RESTRICT
+memberships |o--o{ bookings : SET NULL
+classes ||--o{ class_tags : CASCADE
+tags ||--o{ class_tags : CASCADE
+@enduml
