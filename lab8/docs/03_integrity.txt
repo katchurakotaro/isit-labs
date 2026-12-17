@@ -1,0 +1,25 @@
+BEGIN
+SET
+CREATE FUNCTION
+psql:sql/03_integrity.sql:36: NOTICE:  PASS FK trainer [23503] insert or update on table "classes" violates foreign key constraint "classes_trainer_id_fkey"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS CHECK capacity [23514] new row for relation "classes" violates check constraint "classes_capacity_check"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS CHECK times [23514] new row for relation "schedule" violates check constraint "schedule_check"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS NOT NULL [23502] null value in column "title" of relation "classes" violates not-null constraint
+psql:sql/03_integrity.sql:36: NOTICE:  PASS UNIQUE email [23505] duplicate key value violates unique constraint "clients_email_ci"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS 1:1 profile PK [23505] duplicate key value violates unique constraint "client_profiles_pkey"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS N:M compound PK [23505] duplicate key value violates unique constraint "class_tags_pkey"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS Duplicate booking [23505] duplicate key value violates unique constraint "bookings_confirmed_once"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS RESTRICT trainer [23001] update or delete on table "trainers" violates RESTRICT setting of foreign key constraint "classes_trainer_id_fkey" on table "classes"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS RESTRICT class [23001] update or delete on table "classes" violates RESTRICT setting of foreign key constraint "bookings_class_id_fkey" on table "bookings"
+psql:sql/03_integrity.sql:36: NOTICE:  PASS RESTRICT client [23001] update or delete on table "clients" violates RESTRICT setting of foreign key constraint "memberships_client_id_fkey" on table "memberships"
+DO
+DELETE 1
+DELETE 1
+psql:sql/03_integrity.sql:51: NOTICE:  PASS CASCADE: schedule and class_tags removed
+DO
+psql:sql/03_integrity.sql:51: NOTICE:  PASS SET NULL: booking remains without membership_id
+DELETE 1
+DELETE 1
+DO
+psql:sql/03_integrity.sql:59: NOTICE:  PASS CASCADE: client profile removed
+ROLLBACK

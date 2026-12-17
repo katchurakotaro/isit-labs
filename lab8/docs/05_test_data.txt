@@ -1,0 +1,12 @@
+BEGIN
+SET
+DO
+SELECT 500
+INSERT 0 120000
+ANALYZE
+ classes | slots  | trainers 
+---------+--------+----------
+  120006 | 120006 |      503
+(1 row)
+
+COMMIT

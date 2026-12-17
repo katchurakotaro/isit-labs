@@ -1,0 +1,159 @@
+SET
+CREATE EXTENSION
+psql:sql/06_optimization.sql:4: NOTICE:  index "opt_classes_trainer" does not exist, skipping
+psql:sql/06_optimization.sql:4: NOTICE:  index "opt_schedule_status_date" does not exist, skipping
+psql:sql/06_optimization.sql:4: NOTICE:  index "opt_classes_title_btree" does not exist, skipping
+psql:sql/06_optimization.sql:4: NOTICE:  index "opt_classes_title_trgm" does not exist, skipping
+DROP INDEX
+ANALYZE
+ANALYZE
+=== Q1 BEFORE | classes of trainer ===
+                                                    QUERY PLAN                                                     
+-------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=3224.47..3225.06 rows=238 width=25) (actual time=22.794..22.808 rows=240.00 loops=1)
+   Sort Key: id
+   Sort Method: quicksort  Memory: 36kB
+   Buffers: shared hit=1715
+   ->  Seq Scan on classes  (cost=0.00..3215.07 rows=238 width=25) (actual time=1.909..22.680 rows=240.00 loops=1)
+         Filter: (trainer_id = 46)
+         Rows Removed by Filter: 119766
+         Buffers: shared hit=1715
+ Planning:
+   Buffers: shared hit=30
+ Planning Time: 0.339 ms
+ Execution Time: 22.843 ms
+(12 rows)
+
+CREATE INDEX
+=== Q1 AFTER | B-tree (trainer_id,id) ===
+                                                              QUERY PLAN                                                               
+---------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using opt_classes_trainer on classes  (cost=0.42..402.77 rows=238 width=25) (actual time=0.144..0.318 rows=240.00 loops=1)
+   Index Cond: (trainer_id = 46)
+   Index Searches: 1
+   Buffers: shared hit=5 read=4
+ Planning:
+   Buffers: shared hit=19 read=1
+ Planning Time: 2.765 ms
+ Execution Time: 0.370 ms
+(8 rows)
+
+=== Q2 BEFORE | first page of active schedule ===
+                                                                     QUERY PLAN                                                                     
+----------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=7802.61..7812.69 rows=20 width=27) (actual time=83.276..111.281 rows=20.00 loops=1)
+   Buffers: shared hit=1227
+   ->  Nested Loop  (cost=7802.61..59527.82 rows=102709 width=27) (actual time=83.271..111.268 rows=20.00 loops=1)
+         Buffers: shared hit=1227
+         ->  Gather Merge  (cost=7802.32..19508.13 rows=102709 width=8) (actual time=83.218..111.109 rows=20.00 loops=1)
+               Workers Planned: 1
+               Workers Launched: 1
+               Buffers: shared hit=1167
+               ->  Sort  (cost=6802.31..6953.35 rows=60417 width=8) (actual time=49.840..49.907 rows=1033.50 loops=2)
+                     Sort Key: s.class_date, s.class_id
+                     Sort Method: quicksort  Memory: 3927kB
+                     Buffers: shared hit=1167
+                     Worker 0:  Sort Method: quicksort  Memory: 1300kB
+                     ->  Parallel Seq Scan on schedule s  (cost=0.00..2004.40 rows=60417 width=8) (actual time=0.024..18.949 rows=51431.00 loops=2)
+                           Filter: ((status)::text = 'active'::text)
+                           Rows Removed by Filter: 8572
+                           Buffers: shared hit=1122
+         ->  Index Scan using classes_pkey on classes c  (cost=0.29..0.39 rows=1 width=23) (actual time=0.007..0.007 rows=1.00 loops=20)
+               Index Cond: (id = s.class_id)
+               Index Searches: 20
+               Buffers: shared hit=60
+ Planning:
+   Buffers: shared hit=59
+ Planning Time: 1.101 ms
+ Execution Time: 112.011 ms
+(25 rows)
+
+CREATE INDEX
+=== Q2 AFTER | B-tree (status,class_date,class_id) ===
+                                                                            QUERY PLAN                                                                            
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=0.71..9.82 rows=20 width=27) (actual time=0.137..0.222 rows=20.00 loops=1)
+   Buffers: shared hit=75 read=3
+   ->  Nested Loop  (cost=0.71..46761.71 rows=102709 width=27) (actual time=0.136..0.220 rows=20.00 loops=1)
+         Buffers: shared hit=75 read=3
+         ->  Index Only Scan using opt_schedule_status_date on schedule s  (cost=0.42..6742.02 rows=102709 width=8) (actual time=0.123..0.142 rows=20.00 loops=1)
+               Index Cond: (status = 'active'::text)
+               Heap Fetches: 20
+               Index Searches: 1
+               Buffers: shared hit=15 read=3
+         ->  Index Scan using classes_pkey on classes c  (cost=0.29..0.39 rows=1 width=23) (actual time=0.003..0.003 rows=1.00 loops=20)
+               Index Cond: (id = s.class_id)
+               Index Searches: 20
+               Buffers: shared hit=60
+ Planning:
+   Buffers: shared hit=39 read=1
+ Planning Time: 1.922 ms
+ Execution Time: 0.257 ms
+(17 rows)
+
+=== Q3 BEFORE | contains search without a title index ===
+                                                QUERY PLAN                                                 
+-----------------------------------------------------------------------------------------------------------
+ Seq Scan on classes  (cost=0.00..3215.07 rows=12 width=23) (actual time=63.476..63.636 rows=1.00 loops=1)
+   Filter: ((title)::text ~~* '%token-119999%'::text)
+   Rows Removed by Filter: 120005
+   Buffers: shared hit=1715
+ Planning Time: 0.114 ms
+ Execution Time: 63.648 ms
+(6 rows)
+
+CREATE INDEX
+=== Q3 BTREE | leading wildcard still requires a scan ===
+                                                QUERY PLAN                                                 
+-----------------------------------------------------------------------------------------------------------
+ Seq Scan on classes  (cost=0.00..3215.07 rows=12 width=23) (actual time=73.110..73.223 rows=1.00 loops=1)
+   Filter: ((title)::text ~~* '%token-119999%'::text)
+   Rows Removed by Filter: 120005
+   Buffers: shared hit=1715
+ Planning:
+   Buffers: shared hit=18 read=1
+ Planning Time: 2.215 ms
+ Execution Time: 73.238 ms
+(8 rows)
+
+DROP INDEX
+CREATE INDEX
+=== Q3 AFTER | GIN pg_trgm ===
+                                                             QUERY PLAN                                                              
+-------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on classes  (cost=90.58..135.72 rows=12 width=23) (actual time=1.409..1.410 rows=1.00 loops=1)
+   Recheck Cond: ((title)::text ~~* '%token-119999%'::text)
+   Rows Removed by Index Recheck: 10
+   Heap Blocks: exact=9
+   Buffers: shared hit=76
+   ->  Bitmap Index Scan on opt_classes_title_trgm  (cost=0.00..90.58 rows=12 width=0) (actual time=1.375..1.375 rows=11.00 loops=1)
+         Index Cond: ((title)::text ~~* '%token-119999%'::text)
+         Index Searches: 1
+         Buffers: shared hit=67
+ Planning:
+   Buffers: shared hit=26
+ Planning Time: 1.415 ms
+ Execution Time: 1.524 ms
+(13 rows)
+
+=== FULL REPORT | AVG needs all rows ===
+                                                      QUERY PLAN                                                       
+-----------------------------------------------------------------------------------------------------------------------
+ Aggregate  (cost=3215.08..3215.09 rows=1 width=32) (actual time=29.113..29.114 rows=1.00 loops=1)
+   Buffers: shared hit=1715
+   ->  Seq Scan on classes  (cost=0.00..2915.06 rows=120006 width=2) (actual time=0.012..9.281 rows=120006.00 loops=1)
+         Buffers: shared hit=1715
+ Planning:
+   Buffers: shared hit=12
+ Planning Time: 0.104 ms
+ Execution Time: 29.144 ms
+(8 rows)
+
+=== index sizes ===
+       indexrelname       |  size   
+--------------------------+---------
+ opt_classes_title_trgm   | 3488 kB
+ opt_classes_trainer      | 2656 kB
+ opt_schedule_status_date | 3720 kB
+(3 rows)
+
