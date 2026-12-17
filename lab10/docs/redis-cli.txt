@@ -1,0 +1,19 @@
+redis-cli -p 18911 PING
+PONG
+
+redis-cli -p 18911 --scan --pattern ritm10:*
+ritm10:classes:list:v0:e43a91317bd57cf1df5dbc0d5c51dea07e73adb2a9a65f25e3609c282eec17bf
+ritm10:classes:list:v0:eb42fdefc8eac76f69e03c517ba5fb0c65ec116e2f08b00bedbec32e7d555034
+
+redis-cli -p 18911 TTL ritm10:classes:list:v0:e43a91317bd57cf1df5dbc0d5c51dea07e73adb2a9a65f25e3609c282eec17bf
+31
+
+redis-cli -p 18911 GET ritm10:classes:list:version
+2
+
+php bin/redis-check.php · Redis остановлен
+Redis недоступен (127.0.0.1:18911) или кеш выключен (CACHE_ENABLED=0).
+Проверьте: docker compose ps, docker compose up -d, переменные REDIS_HOST и REDIS_PORT.
+
+redis-cli -p 18911 PING · после перезапуска
+PONG

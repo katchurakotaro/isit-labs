@@ -1,0 +1,7 @@
+Chromium 159.0.8154.6
+PASS Вход в Chromium и загрузка шести занятий
+PASS Серия HTTP 200, X-Cache MISS → HIT, тела совпадают
+PASS После PATCH версия увеличилась, карточка выдаёт MISS и новое название
+PASS Физическая остановка Redis: HTTP 200, X-Cache BYPASS, расписание обновляется в интерфейсе
+PASS После перезапуска Redis: HTTP 200, X-Cache MISS → HIT
+PASS В JavaScript нет необработанных ошибок
