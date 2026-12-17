@@ -1,0 +1,17 @@
+@startuml
+participant "Браузер" as UI
+participant "PHP REST API" as API
+database "PostgreSQL" as DB
+UI -> API : POST /api/auth/login
+API -> DB : поиск пользователя по email
+DB --> API : роль и password_hash
+API -> API : password_verify, random_bytes
+API -> DB : SHA-256 токена, срок действия
+API --> UI : 200 · token, user
+UI -> API : запрос с Authorization: Bearer
+API -> DB : проверка хеша и срока
+API --> UI : 200 / 401 / 403
+UI -> API : POST /api/auth/logout
+API -> DB : удалить хеш текущего токена
+API --> UI : 204
+@enduml
