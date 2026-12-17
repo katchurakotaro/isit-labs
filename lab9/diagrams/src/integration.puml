@@ -1,0 +1,12 @@
+@startuml
+left to right direction
+rectangle "Браузер /client/\nHTML, CSS, app.js" as Client
+rectangle "PHP public/index.php\nМаршрутизатор и проверка Bearer" as Entry
+rectangle "Контроллеры REST\nJSON, проверка прав и полей" as Api
+rectangle "Репозитории / PDO\nПодготовленные запросы" as Repo
+database "PostgreSQL fitness_lab9\nusers, auth_tokens, расписание" as Db
+Client --> Entry : HTTP, JSON, Bearer
+Entry --> Api : маршрут и профиль
+Api --> Repo : операция
+Repo --> Db : SQL с параметрами
+@enduml
