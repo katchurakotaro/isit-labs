@@ -1,0 +1,13 @@
+PATCH /api/classes/2 → HTTP 200
+X-Job-Id: fdef366317bbae8b
+redis-cli LINDEX ritm11q:queue:default 0
+{"id":"fdef366317bbae8b","type":"notification","payload":{"title":"Функциональная тренировка","status":"done","trainer":2},"attempts":0,"created_at":"2026-12-17T21:58:25+03:00"}
+
+GET /api/notifications до запуска → []
+
+[21:58:26] воркер запущен (очередь default). Остановить: Ctrl+C
+[21:58:26] #fdef366317bbae8b notification: начал (попытка 1)
+[21:58:28] #fdef366317bbae8b notification: готово за 2.13 с
+[21:58:29] воркер остановлен (выполнено задач: 1)
+
+GET /api/notifications после запуска → [{"message": "Занятие «Функциональная тренировка»: статус done", "created_at": "2026-12-17 21:58:28.930903+03"}]
