@@ -1,0 +1,1 @@
+Docker Compose: 2 healthy containers; source ZIP unpacked; PHP lint passed; API/cache/events tests passed; browser login correlated; analytics totals = 20000.

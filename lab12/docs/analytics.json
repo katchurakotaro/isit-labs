@@ -1,0 +1,311 @@
+{
+    "0. Пример (ГОТОВО): сколько событий и какая доля ошибок по дням (последние 7 дней)": [
+        {
+            "day": "2026-12-12",
+            "total": 235,
+            "errors": 0,
+            "error_percent": "0.00"
+        },
+        {
+            "day": "2026-12-13",
+            "total": 240,
+            "errors": 1,
+            "error_percent": "0.42"
+        },
+        {
+            "day": "2026-12-14",
+            "total": 850,
+            "errors": 63,
+            "error_percent": "7.41"
+        },
+        {
+            "day": "2026-12-15",
+            "total": 818,
+            "errors": 7,
+            "error_percent": "0.86"
+        },
+        {
+            "day": "2026-12-16",
+            "total": 819,
+            "errors": 6,
+            "error_percent": "0.73"
+        },
+        {
+            "day": "2026-12-17",
+            "total": 806,
+            "errors": 3,
+            "error_percent": "0.37"
+        },
+        {
+            "day": "2026-12-18",
+            "total": 565,
+            "errors": 5,
+            "error_percent": "0.88"
+        }
+    ],
+    "1. Количество событий каждого типа (от самых частых)": [
+        {
+            "type": "login",
+            "total": 5396
+        },
+        {
+            "type": "booking_created",
+            "total": 3396
+        },
+        {
+            "type": "logout",
+            "total": 3008
+        },
+        {
+            "type": "class_updated",
+            "total": 2570
+        },
+        {
+            "type": "booking_cancelled",
+            "total": 1079
+        },
+        {
+            "type": "login_failed",
+            "total": 928
+        },
+        {
+            "type": "class_created",
+            "total": 865
+        },
+        {
+            "type": "client_updated",
+            "total": 473
+        },
+        {
+            "type": "report_requested",
+            "total": 413
+        },
+        {
+            "type": "trainer_updated",
+            "total": 389
+        },
+        {
+            "type": "report_downloaded",
+            "total": 341
+        },
+        {
+            "type": "class_deleted",
+            "total": 308
+        },
+        {
+            "type": "client_created",
+            "total": 267
+        },
+        {
+            "type": "server_error",
+            "total": 218
+        },
+        {
+            "type": "trainer_created",
+            "total": 170
+        },
+        {
+            "type": "trainer_deleted",
+            "total": 94
+        },
+        {
+            "type": "client_deleted",
+            "total": 85
+        }
+    ],
+    "2. Пять самых активных участников (сколько действий выполнил каждый)": [
+        {
+            "name": "Администратор Ритма",
+            "role": "admin",
+            "actions": 8944
+        },
+        {
+            "name": "Вера Петрова",
+            "role": "client",
+            "actions": 3961
+        },
+        {
+            "name": "Алексей Соколов",
+            "role": "client",
+            "actions": 3960
+        },
+        {
+            "name": "Илья Орлов",
+            "role": "trainer",
+            "actions": 2883
+        }
+    ],
+    "3. Количество событий по дням за последние 14 дней": [
+        {
+            "day": "2026-12-05",
+            "total": 205
+        },
+        {
+            "day": "2026-12-06",
+            "total": 229
+        },
+        {
+            "day": "2026-12-07",
+            "total": 830
+        },
+        {
+            "day": "2026-12-08",
+            "total": 822
+        },
+        {
+            "day": "2026-12-09",
+            "total": 796
+        },
+        {
+            "day": "2026-12-10",
+            "total": 815
+        },
+        {
+            "day": "2026-12-11",
+            "total": 835
+        },
+        {
+            "day": "2026-12-12",
+            "total": 235
+        },
+        {
+            "day": "2026-12-13",
+            "total": 240
+        },
+        {
+            "day": "2026-12-14",
+            "total": 850
+        },
+        {
+            "day": "2026-12-15",
+            "total": 818
+        },
+        {
+            "day": "2026-12-16",
+            "total": 819
+        },
+        {
+            "day": "2026-12-17",
+            "total": 806
+        },
+        {
+            "day": "2026-12-18",
+            "total": 565
+        }
+    ],
+    "4. Распределение событий по категориям (число и доля в процентах)": [
+        {
+            "category": "data",
+            "total": 10450,
+            "percent": "52.3"
+        },
+        {
+            "category": "auth",
+            "total": 9332,
+            "percent": "46.7"
+        },
+        {
+            "category": "system",
+            "total": 218,
+            "percent": "1.1"
+        }
+    ],
+    "5. Свой запрос (задание 5.1): например, активность по часам суток": [
+        {
+            "hour": 0,
+            "total": 60
+        },
+        {
+            "hour": 1,
+            "total": 81
+        },
+        {
+            "hour": 2,
+            "total": 89
+        },
+        {
+            "hour": 3,
+            "total": 67
+        },
+        {
+            "hour": 4,
+            "total": 72
+        },
+        {
+            "hour": 5,
+            "total": 88
+        },
+        {
+            "hour": 6,
+            "total": 238
+        },
+        {
+            "hour": 7,
+            "total": 650
+        },
+        {
+            "hour": 8,
+            "total": 1388
+        },
+        {
+            "hour": 9,
+            "total": 1857
+        },
+        {
+            "hour": 10,
+            "total": 1987
+        },
+        {
+            "hour": 11,
+            "total": 1865
+        },
+        {
+            "hour": 12,
+            "total": 1105
+        },
+        {
+            "hour": 13,
+            "total": 964
+        },
+        {
+            "hour": 14,
+            "total": 1473
+        },
+        {
+            "hour": 15,
+            "total": 1770
+        },
+        {
+            "hour": 16,
+            "total": 1853
+        },
+        {
+            "hour": 17,
+            "total": 1537
+        },
+        {
+            "hour": 18,
+            "total": 1278
+        },
+        {
+            "hour": 19,
+            "total": 750
+        },
+        {
+            "hour": 20,
+            "total": 378
+        },
+        {
+            "hour": 21,
+            "total": 230
+        },
+        {
+            "hour": 22,
+            "total": 148
+        },
+        {
+            "hour": 23,
+            "total": 72
+        }
+    ]
+}
