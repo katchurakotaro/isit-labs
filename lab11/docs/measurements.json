@@ -1,0 +1,142 @@
+[
+  {
+    "operation": "Уведомление",
+    "mode": "sync",
+    "sample": 1,
+    "http_ms": 2100.8399999991525,
+    "ready_ms": 2176.026400004048
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "sync",
+    "sample": 2,
+    "http_ms": 2143.554000009317,
+    "ready_ms": 2225.7375000044703
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "sync",
+    "sample": 3,
+    "http_ms": 2174.6552000113297,
+    "ready_ms": 2270.2568000240717
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "sync",
+    "sample": 4,
+    "http_ms": 2175.122899992857,
+    "ready_ms": 2270.769599999767
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "sync",
+    "sample": 5,
+    "http_ms": 2181.7241000244394,
+    "ready_ms": 2243.4015000180807
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "sync",
+    "sample": 1,
+    "http_ms": 2141.0346000047866,
+    "ready_ms": 2219.4429999799468
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "sync",
+    "sample": 2,
+    "http_ms": 2113.939900009427,
+    "ready_ms": 2196.351200022036
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "sync",
+    "sample": 3,
+    "http_ms": 2152.8220000036526,
+    "ready_ms": 2238.1634000048507
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "sync",
+    "sample": 4,
+    "http_ms": 2155.489900003886,
+    "ready_ms": 2270.656200009398
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "sync",
+    "sample": 5,
+    "http_ms": 2154.144500003895,
+    "ready_ms": 2220.6417999987025
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "async",
+    "sample": 1,
+    "http_ms": 124.12389999371953,
+    "ready_ms": 2347.0406999986153
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "async",
+    "sample": 2,
+    "http_ms": 124.02190000284463,
+    "ready_ms": 2328.3571999927517
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "async",
+    "sample": 3,
+    "http_ms": 106.94170001079328,
+    "ready_ms": 2216.0613000160083
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "async",
+    "sample": 4,
+    "http_ms": 103.92970000975765,
+    "ready_ms": 2301.1016999953426
+  },
+  {
+    "operation": "Уведомление",
+    "mode": "async",
+    "sample": 5,
+    "http_ms": 103.09230000711977,
+    "ready_ms": 2187.0992000040133
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "async",
+    "sample": 1,
+    "http_ms": 74.52169997850433,
+    "ready_ms": 2333.1803000182845
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "async",
+    "sample": 2,
+    "http_ms": 113.18960000062361,
+    "ready_ms": 2255.99790000706
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "async",
+    "sample": 3,
+    "http_ms": 118.57839999720454,
+    "ready_ms": 2197.084499988705
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "async",
+    "sample": 4,
+    "http_ms": 92.75280000292696,
+    "ready_ms": 2208.0919000145514
+  },
+  {
+    "operation": "CSV-отчёт",
+    "mode": "async",
+    "sample": 5,
+    "http_ms": 82.22159999422729,
+    "ready_ms": 2145.0426999945194
+  }
+]
