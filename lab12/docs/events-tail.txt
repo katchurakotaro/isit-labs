@@ -1,0 +1,27 @@
+#1      2026-12-18 15:18:16  login           Администратор Ритма Успешный вход
+        details: {"role": "admin", "email": "admin@ritm.test"}   запрос: 3b5fc43137bf85b8
+#2      2026-12-18 15:18:17  login_failed    Администратор Ритма Неудачная попытка входа
+        details: {"email": "admin@ritm.test", "reason": "wrong_password"}   запрос: 5b02bd3d53b51908
+#3      2026-12-18 15:18:17  login_failed    —            Неудачная попытка входа
+        details: {"email": "notfound@ritm.test", "reason": "unknown_email"}   запрос: 835ce6801517bdfc
+#4      2026-12-18 15:18:17  login           Илья Орлов Успешный вход
+        details: {"role": "trainer", "email": "trainer@ritm.test"}   запрос: 705dc8220fabfb4e
+#5      2026-12-18 15:18:18  login           Алексей Соколов Успешный вход
+        details: {"role": "client", "email": "client@ritm.test"}   запрос: 4df18ddb02958fad
+#6      2026-12-18 15:18:18  class_created   Администратор Ритма Создано занятие
+#7      2026-12-18 15:18:18  class_updated   Администратор Ритма Изменено занятие
+        details: {"status": ["active", "active"], "changed": ["capacity"]}   запрос: 6d410291eebce3c3
+#8      2026-12-18 15:18:18  class_deleted   Администратор Ритма Удалено занятие
+#9      2026-12-18 15:18:18  trainer_created Администратор Ритма Операция с trainer
+        details: {"fields": ["name", "specialty"]}   запрос: 62746ab3b0d2f01d
+#10     2026-12-18 15:18:18  trainer_updated Администратор Ритма Операция с trainer
+        details: {"fields": ["name"]}   запрос: d4aaf78d6e52e865
+#11     2026-12-18 15:18:19  trainer_deleted Администратор Ритма Операция с trainer
+        details: {"fields": []}   запрос: 348ec5132968d5b5
+#12     2026-12-18 15:18:19  booking_created Алексей Соколов Запись на занятие
+#13     2026-12-18 15:18:19  booking_cancelled Алексей Соколов Отмена записи
+#14     2026-12-18 15:18:19  server_error    Администратор Ритма Ошибка сервера
+        details: {"code": 500, "file": "EventApiController.php", "line": 47, "path": "/api/debug/error", "class": "RuntimeException", "method": "GET"}   запрос: ca35477898ea0af1
+#15     2026-12-18 15:18:20  report_requested Администратор Ритма Заказан отчёт
+#16     2026-12-18 15:18:23  report_downloaded Администратор Ритма Скачан отчёт
+#17     2026-12-18 15:18:24  logout          Администратор Ритма Выход из системы
