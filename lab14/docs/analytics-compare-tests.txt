@@ -1,0 +1,12 @@
+PASS Число событий в обеих базах одинаково
+PASS Повторный экспорт без дублей
+PASS Запрос 0 совпадает с PostgreSQL
+PASS Запрос 1 совпадает с PostgreSQL
+PASS Запрос 2 совпадает с PostgreSQL
+PASS Запрос 3 совпадает с PostgreSQL
+PASS Запрос 4 совпадает с PostgreSQL
+PASS Запрос 5 совпадает с PostgreSQL
+PASS Запрос 6 совпадает с PostgreSQL
+PASS Проверка копии по всем дням
+
+Итого: 10 прошло, 0 не прошло

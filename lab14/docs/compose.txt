@@ -1,0 +1,5 @@
+NAME                            IMAGE                                 COMMAND                  SERVICE      CREATED         STATUS                   PORTS
+isit-lab14-check-clickhouse-1   clickhouse/clickhouse-server:25.8.4   "/entrypoint.sh"         clickhouse   8 seconds ago   Up 6 seconds (healthy)   127.0.0.1:18123->8123/tcp
+isit-lab14-check-db-1           postgres:16                           "docker-entrypoint.s…"   db           4 minutes ago   Up 4 minutes (healthy)   127.0.0.1:15435->5432/tcp
+isit-lab14-check-grafana-1      grafana/grafana:11.3.0                "/run.sh"                grafana      7 seconds ago   Up 5 seconds             127.0.0.1:13000->3000/tcp
+isit-lab14-check-redis-1        redis:7                               "docker-entrypoint.s…"   redis        4 minutes ago   Up 4 minutes (healthy)   127.0.0.1:16382->6379/tcp
