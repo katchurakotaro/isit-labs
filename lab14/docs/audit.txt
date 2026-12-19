@@ -1,0 +1,1 @@
+Source ZIP unpacked, PHP lint, Compose containers, regressions, actual outage/catch-up, 22k export with idempotence, seven equal analytics queries, Grafana live plugin queries and browser dashboard, exact paired 5M benchmark.

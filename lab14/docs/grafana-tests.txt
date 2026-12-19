@@ -1,0 +1,12 @@
+Datasource: OK
+PASS Grafana: Всего событий; rows=1
+PASS Grafana: Ошибок сервера; rows=1
+PASS Grafana: Неудачных входов; rows=1
+PASS Grafana: Поисковых запросов; rows=1
+PASS Grafana: События по типам; rows=18
+PASS Grafana: События по категориям; rows=4
+PASS Grafana: События по дням; rows=31
+PASS Grafana: Доля ошибок по дням, %; rows=31
+PASS Grafana: Самые активные участники; rows=4
+PASS Grafana: Поисковые запросы без результатов; rows=3
+PASS Grafana: линия событий по дням, drawStyle=line, повторный запрос вернул данные.

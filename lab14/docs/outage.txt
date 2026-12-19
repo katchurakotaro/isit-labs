@@ -1,0 +1,17 @@
+docker compose stop clickhouse
+POST /api/auth/login → HTTP 200
+[16:16:40] воркер запущен (очередь analytics). Остановить: Ctrl+C
+[16:16:40] #730e8fb5cd8c77a8 events_export: начал (попытка 1)
+[16:16:40] #730e8fb5cd8c77a8 events_export: готово за 0.06 с
+[16:16:41] воркер остановлен (выполнено задач: 1)
+
+docker compose start clickhouse
+PostgreSQL: 4 событий
+ClickHouse: 3 событий (последний номер: 3)
+Не перенесено: 1
+
+перенесена пачка: 1 (всего 1)
+перенесено событий: 1 за 0.12 с
+PostgreSQL: 4 событий
+ClickHouse: 4 событий (последний номер: 4)
+Всё перенесено.
