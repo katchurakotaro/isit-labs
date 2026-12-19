@@ -1,0 +1,58 @@
+name: isit-lab13
+services:
+  redis:
+    image: redis:7
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec"]
+    volumes:
+      - redisdata:/data
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "PING"]
+      interval: 2s
+      timeout: 1s
+      retries: 15
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: fitnessapp13
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: fitness_lab_local
+    ports:
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d fitnessapp13"]
+      interval: 2s
+      timeout: 1s
+      retries: 15
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  opensearch:
+    image: opensearchproject/opensearch:2.17.1
+    environment:
+      - discovery.type=single-node
+      - DISABLE_SECURITY_PLUGIN=true        # без логина и HTTPS: в рабочей системе так делать нельзя
+      - DISABLE_INSTALL_DEMO_CONFIG=true
+      - bootstrap.memory_lock=false
+      - OPENSEARCH_JAVA_OPTS=${OPENSEARCH_JAVA_OPTS:--Xms512m -Xmx512m}     # память для OpenSearch; если Docker не хватает памяти (контейнер завершился с кодом 137), уменьшите: -Xms256m -Xmx256m
+      - DISABLE_PERFORMANCE_ANALYZER_AGENT_CLI=true                          # отключаем служебный агент мониторинга: он ест память и нам не нужен
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    ports:
+      - "127.0.0.1:${OPENSEARCH_PORT:-9200}:9200"
+    volumes:
+      - osdata13:/usr/share/opensearch/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:9200/_cluster/health?wait_for_status=yellow || exit 1"]
+      interval: 5s
+      timeout: 4s
+      retries: 40
+      start_period: 25s
+
+volumes:
+  pgdata:
+  redisdata:
+  osdata13:

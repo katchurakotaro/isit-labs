@@ -1,0 +1,30 @@
+docker compose stop opensearch
+HTTP 200
+X-Search-Engine: postgres
+{
+ "total": 1,
+ "results": [
+  {
+   "id": 3,
+   "title": "Пилатес",
+   "description": "Упражнения для укрепления мышц корпуса и улучшения осанки.",
+   "trainer_id": 3,
+   "trainer": "Мария Котова",
+   "type": "group",
+   "capacity": 10,
+   "status": "active",
+   "date": "2026-12-18",
+   "room": "Зал 3",
+   "score": null,
+   "highlight": {}
+  }
+ ],
+ "engine": "postgres",
+ "took_ms": 13.16,
+ "message": null
+}
+
+docker compose start opensearch
+HTTP 200
+X-Search-Engine: opensearch
+Найдено: 1

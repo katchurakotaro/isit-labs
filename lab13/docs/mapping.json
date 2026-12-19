@@ -1,0 +1,43 @@
+{
+  "ritm13_classes_v212adce084c1": {
+    "mappings": {
+      "dynamic": "strict",
+      "properties": {
+        "capacity": {
+          "type": "integer"
+        },
+        "date": {
+          "type": "date",
+          "format": "yyyy-MM-dd"
+        },
+        "description": {
+          "type": "text",
+          "analyzer": "russian"
+        },
+        "id": {
+          "type": "integer"
+        },
+        "room": {
+          "type": "keyword"
+        },
+        "status": {
+          "type": "keyword"
+        },
+        "title": {
+          "type": "text",
+          "analyzer": "russian"
+        },
+        "trainer": {
+          "type": "text",
+          "analyzer": "russian"
+        },
+        "trainer_id": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "keyword"
+        }
+      }
+    }
+  }
+}
