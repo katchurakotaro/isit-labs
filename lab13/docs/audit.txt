@@ -1,0 +1,1 @@
+Compose: 3 healthy containers; source ZIP unpacked; PHP lint, API/cache/events/search tests, browser highlight, physical OpenSearch outage and recovery; small/100006 comparisons; restored demo DB.

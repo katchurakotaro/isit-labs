@@ -1,0 +1,106 @@
+[
+    {
+        "query": "тренировки",
+        "postgres": {
+            "total": 0,
+            "ms": 7.12,
+            "first": null
+        },
+        "search": {
+            "total": 2,
+            "ms": 38.86,
+            "first": "Функциональная тренировка"
+        }
+    },
+    {
+        "query": "тренеровка",
+        "postgres": {
+            "total": 0,
+            "ms": 9.83,
+            "first": null
+        },
+        "search": {
+            "total": 2,
+            "ms": 39.31,
+            "first": "Функциональная тренировка"
+        }
+    },
+    {
+        "query": "спина здоровая",
+        "postgres": {
+            "total": 0,
+            "ms": 12.29,
+            "first": null
+        },
+        "search": {
+            "total": 1,
+            "ms": 41.3,
+            "first": "Здоровая спина"
+        }
+    },
+    {
+        "query": "Смирнова",
+        "postgres": {
+            "total": 0,
+            "ms": 10.95,
+            "first": null
+        },
+        "search": {
+            "total": 1,
+            "ms": 28.81,
+            "first": "Йога"
+        }
+    },
+    {
+        "query": "корпуса",
+        "postgres": {
+            "total": 0,
+            "ms": 7.05,
+            "first": null
+        },
+        "search": {
+            "total": 1,
+            "ms": 27.5,
+            "first": "Пилатес"
+        }
+    },
+    {
+        "query": "Пилатес",
+        "postgres": {
+            "total": 1,
+            "ms": 9.99,
+            "first": "Пилатес"
+        },
+        "search": {
+            "total": 1,
+            "ms": 29.42,
+            "first": "Пилатес"
+        }
+    },
+    {
+        "query": "выносливость",
+        "postgres": {
+            "total": 0,
+            "ms": 7.76,
+            "first": null
+        },
+        "search": {
+            "total": 1,
+            "ms": 44.46,
+            "first": "Функциональная тренировка"
+        }
+    },
+    {
+        "query": "несуществующееслово",
+        "postgres": {
+            "total": 0,
+            "ms": 9.57,
+            "first": null
+        },
+        "search": {
+            "total": 0,
+            "ms": 47.26,
+            "first": null
+        }
+    }
+]
