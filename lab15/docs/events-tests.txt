@@ -1,0 +1,99 @@
+PASS Вход администратора
+PASS login: X-Request-Id
+PASS login: запись связана с HTTP
+PASS Вход содержит участника
+PASS login_failed: X-Request-Id
+PASS login_failed: запись связана с HTTP
+PASS Неверный пароль: 401, причина, известный пользователь
+PASS login_failed: X-Request-Id
+PASS login_failed: запись связана с HTTP
+PASS Неизвестный email: участник NULL
+PASS Журнал доступен только администратору
+PASS Создание занятия 201
+PASS class_created: X-Request-Id
+PASS class_created: запись связана с HTTP
+PASS Создание: ID
+PASS class_updated: X-Request-Id
+PASS class_updated: запись связана с HTTP
+PASS Изменение: поля
+PASS class_deleted: X-Request-Id
+PASS class_deleted: запись связана с HTTP
+PASS Удаление: ID
+PASS 404 не пишет удаление
+PASS 422 не пишет создание
+PASS Создание тренера
+PASS trainer_created: X-Request-Id
+PASS trainer_created: запись связана с HTTP
+PASS Тренер: запись
+PASS trainer_updated: X-Request-Id
+PASS trainer_updated: запись связана с HTTP
+PASS trainer_deleted: X-Request-Id
+PASS trainer_deleted: запись связана с HTTP
+PASS Запись клиента
+PASS booking_created: X-Request-Id
+PASS booking_created: запись связана с HTTP
+PASS Отмена записи
+PASS booking_cancelled: X-Request-Id
+PASS booking_cancelled: запись связана с HTTP
+PASS Учебная ошибка 500
+PASS server_error: X-Request-Id
+PASS server_error: запись связана с HTTP
+PASS Ошибка содержит метод, путь и код
+PASS Комбинированные фильтры, count и корреляция
+
+GET /api/events?type=class_updated&user_id=1&request_id=6ab46a05ef025038&limit=1
+HTTP 200; X-Total-Count: 1
+[
+    {
+        "id": 7,
+        "occurred_at": "2026-12-23 23:10:48.245811+03",
+        "type": "class_updated",
+        "category": "data",
+        "user_id": 1,
+        "user_name": "Администратор Ритма",
+        "entity_type": "class",
+        "entity_id": 7,
+        "description": "Изменено занятие",
+        "details": {
+            "status": [
+                "active",
+                "active"
+            ],
+            "changed": [
+                "capacity"
+            ]
+        },
+        "ip": "127.0.0.1",
+        "request_id": "6ab46a05ef025038"
+    }
+]
+
+PASS Дата включительно и страницы
+PASS Сортировка по убыванию
+PASS 422 type=invalid
+PASS 422 type%5B%5D=login
+PASS 422 sort=bad
+PASS 422 limit=0
+PASS 422 offset=-1
+PASS 422 from=2026-02-30
+PASS 422 from=2026-04-01&to=2026-03-01
+PASS 422 user_id=1%20OR%201=1
+PASS Рекурсивная очистка и регистр
+PASS Пароль и токен отсутствуют в журнале
+PASS Заказ отчёта 202
+PASS report_requested: X-Request-Id
+PASS report_requested: запись связана с HTTP
+[23:10:50] воркер запущен (очередь reports). Остановить: Ctrl+C
+[23:10:50] #6ed56014e6d0faa2 report: начал (попытка 1)
+[23:10:52] #6ed56014e6d0faa2 report: готово за 2.14 с
+[23:10:53] воркер остановлен (выполнено задач: 1)
+PASS Воркер отчёта
+PASS CSV загружен
+PASS report_downloaded: X-Request-Id
+PASS report_downloaded: запись связана с HTTP
+PASS Отказ журнала не ломает вход
+PASS logout: X-Request-Id
+PASS logout: запись связана с HTTP
+PASS Выход 204, автор сохранён
+
+Итого: 65 прошло, 0 не прошло

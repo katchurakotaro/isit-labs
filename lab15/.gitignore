@@ -1,0 +1,9 @@
+.env
+.env.*
+*.lock
+/storage/
+**/storage/reports/*.csv
+**/storage/reports/*.tmp
+
+.env
+.env.*
