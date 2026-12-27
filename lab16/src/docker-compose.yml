@@ -1,0 +1,150 @@
+name: isit-lab16
+services:
+  redis:
+    image: redis:7
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec"]
+    volumes:
+      - redisdata:/data
+    ports:
+      - "127.0.0.1:${REDIS_PORT:-6379}:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "PING"]
+      interval: 2s
+      timeout: 1s
+      retries: 15
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: fitnessapp16
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: fitness_lab_local
+    ports:
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d fitnessapp16"]
+      interval: 2s
+      timeout: 1s
+      retries: 15
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  opensearch:
+    profiles: ["search", "full"]
+    image: opensearchproject/opensearch:2.17.1
+    environment:
+      - discovery.type=single-node
+      - DISABLE_SECURITY_PLUGIN=true        # без логина и HTTPS: в рабочей системе так делать нельзя
+      - DISABLE_INSTALL_DEMO_CONFIG=true
+      - bootstrap.memory_lock=false
+      - OPENSEARCH_JAVA_OPTS=${OPENSEARCH_JAVA_OPTS:--Xms512m -Xmx512m}     # память для OpenSearch; если Docker не хватает памяти (контейнер завершился с кодом 137), уменьшите: -Xms256m -Xmx256m
+      - DISABLE_PERFORMANCE_ANALYZER_AGENT_CLI=true                          # отключаем служебный агент мониторинга: он ест память и нам не нужен
+    ulimits:
+      nofile:
+        soft: 65536
+        hard: 65536
+    ports:
+      - "127.0.0.1:${OPENSEARCH_PORT:-9200}:9200"
+    volumes:
+      - osdata16:/usr/share/opensearch/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://localhost:9200/_cluster/health?wait_for_status=yellow || exit 1"]
+      interval: 5s
+      timeout: 4s
+      retries: 40
+      start_period: 25s
+
+  clickhouse:
+    profiles: ["analytics", "full"]
+    image: clickhouse/clickhouse-server:25.8.4
+    environment:
+      CLICKHOUSE_USER: app                  # пользователь приложения (обычная учётная запись default для приложения не используется)
+      CLICKHOUSE_PASSWORD: secret
+    ports:
+      - "127.0.0.1:${CLICKHOUSE_PORT:-8123}:8123"     # HTTP-интерфейс: через него работают приложение, curl и Grafana
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
+    volumes:
+      - ./clickhouse/low-memory.xml:/etc/clickhouse-server/config.d/low-memory.xml:ro
+      - ./clickhouse/init.sql:/docker-entrypoint-initdb.d/init.sql:ro     # создаёт базу analytics при первом запуске
+      - chdata16:/var/lib/clickhouse
+
+    healthcheck:
+      test: ["CMD-SHELL", "clickhouse-client --user app --password secret --query 'SELECT 1'"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  # Grafana: графики и информационные панели. Источник данных (ClickHouse) и панель подключаются автоматически из папки grafana/.
+  # Первый запуск скачивает плагин ClickHouse (нужен интернет), поэтому стартует дольше. Вход: admin / admin; просмотр без входа разрешён.
+  grafana:
+    profiles: ["analytics", "full"]
+    image: grafana/grafana:11.3.0
+    depends_on:
+      - clickhouse
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin
+      GF_INSTALL_PLUGINS: grafana-clickhouse-datasource 4.23.5   # плагин ClickHouse (версия закреплена, чтобы панели вели себя одинаково у всех)
+      GF_AUTH_ANONYMOUS_ENABLED: "true"      # смотреть панели можно без входа (только для учёбы)
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_USERS_DEFAULT_THEME: light
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    ports:
+      - "127.0.0.1:${GRAFANA_PORT:-3000}:3000"
+    volumes:
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - gfdata16:/var/lib/grafana
+
+  app:
+    build: .
+    image: isit-lab16-php
+    profiles: ["app"]
+    working_dir: /app
+    command: sh -c "php bin/init-db.php && php -S 0.0.0.0:8000 -t public"
+    environment: &app-env
+      DB_HOST: db
+      REDIS_HOST: redis
+      OPENSEARCH_URL: http://opensearch:9200
+      CLICKHOUSE_URL: http://clickhouse:8123
+      GRAFANA_URL: http://grafana:3000
+      SEARCH_ENABLED: "${SEARCH_ENABLED:-1}"
+      CLICKHOUSE_ENABLED: "${CLICKHOUSE_ENABLED:-1}"
+      AI_MODE: "${AI_MODE:-mock}"
+      APP_DEBUG: "${APP_DEBUG:-0}"
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY:-}"
+      OPENAI_API_KEY: "${OPENAI_API_KEY:-}"
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    volumes:
+      - ./:/app
+    ports:
+      - "127.0.0.1:${APP_PORT:-8000}:8000"
+  worker:
+    image: isit-lab16-php
+    profiles: ["app"]
+    working_dir: /app
+    command: sh -c "php bin/init-db.php && php bin/worker.php"
+    environment: *app-env
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    volumes: [".:/app"]
+  worker-search:
+    extends: worker
+    command: sh -c "php bin/init-db.php && php bin/worker.php --queue=search"
+  worker-analytics:
+    extends: worker
+    command: sh -c "php bin/init-db.php && php bin/worker.php --queue=analytics"
+  worker-reports:
+    extends: worker
+    command: sh -c "php bin/init-db.php && php bin/worker.php --queue=reports"
+volumes:
+  pgdata:
+  redisdata:
+  osdata16:
+  chdata16:
+  gfdata16:

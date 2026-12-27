@@ -1,0 +1,59 @@
+[Wed Dec 23 23:55:06 2026] PHP 8.4.28 Development Server (http://127.0.0.1:18940) started
+[Wed Dec 23 23:55:06 2026] 127.0.0.1:63473 Accepted
+[Wed Dec 23 23:55:06 2026] 127.0.0.1:63473 Closed without sending a request; it was probably just an unused speculative preconnection
+[Wed Dec 23 23:55:06 2026] 127.0.0.1:63473 Closing
+[Wed Dec 23 23:55:06 2026] 127.0.0.1:63483 Accepted
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63483 [200]: POST /api/auth/login
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63483 Closing
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63595 Accepted
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63595 [200]: GET /api/auth/me
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63595 Closing
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63605 Accepted
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63605 [200]: GET /api/auth/me
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63605 Closing
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63608 Accepted
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63608 [200]: GET /api/auth/me
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63608 Closing
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63615 Accepted
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63615 [200]: GET /api/auth/me
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63615 Closing
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63617 Accepted
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63617 [200]: GET /api/trainers/2/classes
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63617 Closing
+[Wed Dec 23 23:55:07 2026] 127.0.0.1:63619 Accepted
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63619 [200]: GET /api/trainers/2/classes
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63619 Closing
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63621 Accepted
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63621 [200]: GET /api/trainers/2/classes
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63621 Closing
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63724 Accepted
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63724 [200]: GET /api/trainers/2/classes
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63724 Closing
+[Wed Dec 23 23:55:08 2026] 127.0.0.1:63737 Accepted
+[Wed Dec 23 23:55:09 2026] МЕДЛЕННЫЙ ЗАПРОС GET /api/classes 720.96 ms SQL=3
+[Wed Dec 23 23:55:09 2026] 127.0.0.1:63737 [200]: GET /api/classes?q=%E2%84%96499991&page=1&limit=10
+[Wed Dec 23 23:55:09 2026] 127.0.0.1:63737 Closing
+[Wed Dec 23 23:55:09 2026] 127.0.0.1:63779 Accepted
+[Wed Dec 23 23:55:10 2026] МЕДЛЕННЫЙ ЗАПРОС GET /api/classes 779.88 ms SQL=3
+[Wed Dec 23 23:55:10 2026] 127.0.0.1:63779 [200]: GET /api/classes?q=%E2%84%96499991&page=1&limit=10
+[Wed Dec 23 23:55:10 2026] 127.0.0.1:63779 Closing
+[Wed Dec 23 23:55:10 2026] 127.0.0.1:63794 Accepted
+[Wed Dec 23 23:55:10 2026] МЕДЛЕННЫЙ ЗАПРОС GET /api/classes 712.78 ms SQL=3
+[Wed Dec 23 23:55:10 2026] 127.0.0.1:63794 [200]: GET /api/classes?q=%E2%84%96499991&page=1&limit=10
+[Wed Dec 23 23:55:10 2026] 127.0.0.1:63794 Closing
+[Wed Dec 23 23:55:10 2026] 127.0.0.1:63811 Accepted
+[Wed Dec 23 23:55:11 2026] МЕДЛЕННЫЙ ЗАПРОС GET /api/classes 752.52 ms SQL=3
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63811 [200]: GET /api/classes?q=%E2%84%96499991&page=1&limit=10
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63811 Closing
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63821 Accepted
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63821 [200]: GET /api/classes?date=2024-01-01&page=1&limit=10&sort=date
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63821 Closing
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63823 Accepted
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63823 [200]: GET /api/classes?date=2024-01-01&page=1&limit=10&sort=date
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63823 Closing
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63825 Accepted
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63825 [200]: GET /api/classes?date=2024-01-01&page=1&limit=10&sort=date
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63825 Closing
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63827 Accepted
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63827 [200]: GET /api/classes?date=2024-01-01&page=1&limit=10&sort=date
+[Wed Dec 23 23:55:11 2026] 127.0.0.1:63827 Closing

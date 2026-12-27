@@ -1,0 +1,11 @@
+OK PostgreSQL: 15 таблиц
+OK Redis: PING/PONG
+OK Очередь и воркер: пробная задача выполнена
+OK REST API и вход: 401 без токена, 200 после входа
+OK Кеш: повторный запрос HIT
+OK Журнал: события входа записаны
+OK OpenSearch: поиск вернул занятия
+OK ClickHouse: таблица events доступна
+OK Grafana: панель аналитики доступна
+OK AI: резюме получено (mock-ritm-v1)
+Итого: 10 OK, 0 FAIL, 0 SKIP

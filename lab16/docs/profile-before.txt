@@ -1,0 +1,54 @@
+Строк classes: 500006
+Запрос | среднее мс | p95 мс | максимум мс | SQL | байт | всего
+Кто я | 51.72 | 60.34 | 60.34 | 1 | 140 | —
+Занятия тренера 2 | 4225.03 | 4290.53 | 4290.53 | 3 | 71291837 | 166669
+Поиск по названию | 2819.72 | 2913.73 | 2913.73 | 3 | 429 | 1
+Расписание по дате | 140.43 | 173.16 | 173.16 | 3 | 4293 | 36
+
+EXPLAIN Название
+Gather  (cost=1000.00..15805.20 rows=50 width=4) (actual time=387.431..391.850 rows=1 loops=1)
+  Workers Planned: 2
+  Workers Launched: 2
+  Buffers: shared hit=11208 read=1030
+  ->  Parallel Seq Scan on classes  (cost=0.00..14800.20 rows=21 width=4) (actual time=384.005..384.011 rows=0 loops=3)
+        Filter: ((title)::text ~~* '%№499991%'::text)
+        Rows Removed by Filter: 166668
+        Buffers: shared hit=11208 read=1030
+Planning:
+  Buffers: shared hit=14
+Planning Time: 0.938 ms
+Execution Time: 391.873 ms
+
+EXPLAIN Дата
+Limit  (cost=8277.51..8278.68 rows=10 width=12) (actual time=26.652..30.613 rows=10 loops=1)
+  Buffers: shared hit=4431 read=318
+  ->  Gather Merge  (cost=8277.51..8281.01 rows=30 width=12) (actual time=26.650..30.608 rows=10 loops=1)
+        Workers Planned: 2
+        Workers Launched: 2
+        Buffers: shared hit=4431 read=318
+        ->  Sort  (cost=7277.49..7277.53 rows=15 width=12) (actual time=22.055..22.056 rows=3 loops=3)
+              Sort Key: start_time
+              Sort Method: top-N heapsort  Memory: 25kB
+              Buffers: shared hit=4431 read=318
+              Worker 0:  Sort Method: quicksort  Memory: 25kB
+              Worker 1:  Sort Method: quicksort  Memory: 25kB
+              ->  Parallel Seq Scan on schedule  (cost=0.00..7277.20 rows=15 width=12) (actual time=14.360..21.936 rows=12 loops=3)
+                    Filter: (class_date = '2024-01-01'::date)
+                    Rows Removed by Filter: 166657
+                    Buffers: shared hit=4355 read=318
+Planning:
+  Buffers: shared hit=61
+Planning Time: 1.135 ms
+Execution Time: 30.679 ms
+
+EXPLAIN Тренер
+Limit  (cost=0.42..2.00 rows=10 width=4) (actual time=0.032..0.039 rows=10 loops=1)
+  Buffers: shared hit=3 read=1
+  ->  Index Scan using classes_pkey on classes  (cost=0.42..26445.53 rows=167602 width=4) (actual time=0.031..0.037 rows=10 loops=1)
+        Filter: (trainer_id = 2)
+        Rows Removed by Filter: 19
+        Buffers: shared hit=3 read=1
+Planning:
+  Buffers: shared hit=7
+Planning Time: 0.131 ms
+Execution Time: 0.051 ms
