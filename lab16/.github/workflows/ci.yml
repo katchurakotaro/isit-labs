@@ -1,0 +1,28 @@
+name: ISIT lab 16 checks
+on: [push, pull_request]
+jobs:
+  lightweight:
+    runs-on: ubuntu-latest
+    env:
+      SEARCH_ENABLED: '0'
+      CLICKHOUSE_ENABLED: '0'
+      APP_DEBUG: '1'
+      AI_MODE: mock
+      AI_BACKOFF_MS: '0'
+    defaults:
+      run:
+        working-directory: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo_pgsql, redis, curl, mbstring, pcntl
+      - run: docker compose up -d --wait db redis
+      - run: php bin/init-db.php
+      - run: |
+          php -S 127.0.0.1:8000 -t public > server.log 2>&1 &
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8000/client/ >/dev/null && break; sleep 1; done
+          php tests/run-all.php --skip-search --skip-analytics
+      - if: always()
+        run: docker compose down

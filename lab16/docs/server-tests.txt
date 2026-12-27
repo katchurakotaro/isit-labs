@@ -1,0 +1,668 @@
+[Wed Dec 23 23:59:34 2026] PHP 8.4.28 Development Server (http://127.0.0.1:18942) started
+[Wed Dec 23 23:59:34 2026] 127.0.0.1:65433 Accepted
+[Wed Dec 23 23:59:34 2026] 127.0.0.1:65433 Closed without sending a request; it was probably just an unused speculative preconnection
+[Wed Dec 23 23:59:34 2026] 127.0.0.1:65433 Closing
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49196 Accepted
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49196 [401]: GET /api/auth/me
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49196 Closing
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49212 Accepted
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49212 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49212 Closing
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49224 Accepted
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49224 [200]: GET /api/auth/me
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49224 Closing
+[Wed Dec 23 23:59:37 2026] 127.0.0.1:49226 Accepted
+[Wed Dec 23 23:59:38 2026] 127.0.0.1:49226 [200]: GET /api/classes?limit=2
+[Wed Dec 23 23:59:38 2026] 127.0.0.1:49226 Closing
+[Wed Dec 23 23:59:38 2026] 127.0.0.1:49229 Accepted
+[Wed Dec 23 23:59:38 2026] 127.0.0.1:49229 [200]: GET /api/classes?limit=2
+[Wed Dec 23 23:59:38 2026] 127.0.0.1:49229 Closing
+[Wed Dec 23 23:59:38 2026] 127.0.0.1:49236 Accepted
+[Wed Dec 23 23:59:38 2026] 127.0.0.1:49236 [200]: POST /api/classes/1/ai/summary
+[Wed Dec 23 23:59:38 2026] 127.0.0.1:49236 Closing
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49303 Accepted
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49303 [401]: GET /api/classes
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49303 Closing
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49304 Accepted
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49304 [401]: GET /api/missing
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49304 Closing
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49305 Accepted
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49305 [401]: GET /api/classes
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49305 Closing
+[Wed Dec 23 23:59:39 2026] 127.0.0.1:49306 Accepted
+[Wed Dec 23 23:59:40 2026] 127.0.0.1:49306 [401]: POST /api/auth/login
+[Wed Dec 23 23:59:40 2026] 127.0.0.1:49306 Closing
+[Wed Dec 23 23:59:40 2026] 127.0.0.1:49318 Accepted
+[Wed Dec 23 23:59:40 2026] 127.0.0.1:49318 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:40 2026] 127.0.0.1:49318 Closing
+[Wed Dec 23 23:59:40 2026] 127.0.0.1:49329 Accepted
+[Wed Dec 23 23:59:41 2026] 127.0.0.1:49329 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:41 2026] 127.0.0.1:49329 Closing
+[Wed Dec 23 23:59:41 2026] 127.0.0.1:49336 Accepted
+[Wed Dec 23 23:59:41 2026] 127.0.0.1:49336 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:41 2026] 127.0.0.1:49336 Closing
+[Wed Dec 23 23:59:41 2026] 127.0.0.1:49447 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49447 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49447 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49454 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49454 [200]: GET /api/auth/me
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49454 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49457 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49457 [200]: GET /api/classes?q=%D0%BF%D0%98%D0%9B%D0%B0%D0%A2
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49457 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49493 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49493 [200]: GET /api/classes?q=%27%20OR%201%3D1%20--
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49493 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49567 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49567 [200]: GET /api/trainer/classes
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49567 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49582 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49582 [200]: GET /api/trainer/classes/2/participants
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49582 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49589 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49589 [403]: GET /api/trainer/classes/3/participants
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49589 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49595 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49595 [403]: GET /api/clients
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49595 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49597 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49597 [403]: POST /api/classes
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49597 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49599 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49599 [403]: DELETE /api/classes/1
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49599 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49601 Accepted
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49601 [422]: POST /api/classes
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49601 Closing
+[Wed Dec 23 23:59:42 2026] 127.0.0.1:49603 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49603 [201]: POST /api/classes
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49603 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49607 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49607 [200]: GET /api/classes/7
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49607 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49610 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49610 [200]: PUT /api/classes/7
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49610 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49614 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49614 [200]: PATCH /api/classes/7
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49614 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49705 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49705 [204]: DELETE /api/classes/7
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49705 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49742 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49742 [404]: GET /api/classes/7
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49742 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49755 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49755 [409]: DELETE /api/trainers/2
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49755 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49759 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49759 [409]: POST /api/clients
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49759 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49761 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49761 [200]: GET /api/memberships/me
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49761 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49763 Accepted
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49763 [403]: POST /api/classes/2/book
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49763 Closing
+[Wed Dec 23 23:59:43 2026] 127.0.0.1:49765 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49765 [409]: POST /api/classes/4/book
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49765 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49768 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49768 [200]: POST /api/classes/2/book
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49768 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49772 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49772 [409]: POST /api/classes/2/book
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49772 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49774 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49774 [404]: DELETE /api/classes/2/book
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:49774 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50097 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50097 [200]: DELETE /api/classes/2/book
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50097 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50129 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50129 [401]: GET /api/auth/me
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50129 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50131 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50131 [204]: POST /api/auth/logout
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50131 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50134 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50134 [401]: GET /api/classes
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50134 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50136 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50136 [204]: POST /api/auth/logout
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50136 Closing
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50143 Accepted
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50143 [204]: POST /api/auth/logout
+[Wed Dec 23 23:59:44 2026] 127.0.0.1:50143 Closing
+[Wed Dec 23 23:59:46 2026] 127.0.0.1:50175 Accepted
+[Wed Dec 23 23:59:46 2026] 127.0.0.1:50175 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:46 2026] 127.0.0.1:50175 Closing
+[Wed Dec 23 23:59:46 2026] 127.0.0.1:50279 Accepted
+[Wed Dec 23 23:59:47 2026] 127.0.0.1:50279 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:47 2026] 127.0.0.1:50279 Closing
+[Wed Dec 23 23:59:47 2026] 127.0.0.1:50286 Accepted
+[Wed Dec 23 23:59:47 2026] 127.0.0.1:50286 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:47 2026] 127.0.0.1:50286 Closing
+[Wed Dec 23 23:59:47 2026] 127.0.0.1:50420 Accepted
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50420 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50420 Closing
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50424 Accepted
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50424 [200]: GET /api/trainers
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50424 Closing
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50427 Accepted
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50427 [200]: GET /api/trainers
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50427 Closing
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50435 Accepted
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50435 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50435 Closing
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50454 Accepted
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50454 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50454 Closing
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50461 Accepted
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50461 [200]: GET /api/classes?sort=-id&limit=2
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50461 Closing
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50464 Accepted
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50464 [200]: GET /api/classes?sort=-id&limit=2
+[Wed Dec 23 23:59:48 2026] 127.0.0.1:50464 Closing
+[Wed Dec 23 23:59:49 2026] 127.0.0.1:50634 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50634 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50634 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50639 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50639 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50639 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50642 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50642 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50642 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50646 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50646 [200]: GET /api/classes?sort=-id&limit=2&page=2
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50646 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50653 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50653 [200]: GET /api/classes?sort=-id&limit=2
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50653 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50656 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50656 [200]: GET /api/classes?sort=-id&limit=2&type=individual
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50656 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50659 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50659 [200]: GET /api/classes?sort=-id&limit=2
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50659 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50662 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50662 [403]: GET /api/classes/1
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50662 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50669 Accepted
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50669 [401]: GET /api/classes/2
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50669 Closing
+[Wed Dec 23 23:59:50 2026] 127.0.0.1:50670 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50670 [201]: POST /api/classes
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50670 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50674 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50674 [200]: GET /api/classes?sort=-id&limit=2
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50674 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50686 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50686 [200]: GET /api/classes/7
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50686 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50692 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50692 [200]: PATCH /api/classes/7
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50692 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50702 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50702 [200]: GET /api/classes/7
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50702 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50708 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50708 [200]: GET /api/classes?sort=-id&limit=2
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50708 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50714 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50714 [204]: DELETE /api/classes/7
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50714 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50719 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50719 [200]: GET /api/classes?sort=-id&limit=2
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50719 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50725 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50725 [404]: GET /api/classes/7
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50725 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50728 Accepted
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50728 [200]: GET /api/trainers
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50728 Closing
+[Wed Dec 23 23:59:51 2026] 127.0.0.1:50731 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50731 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50731 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50734 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50734 [200]: PATCH /api/trainers/2
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50734 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50738 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50738 [200]: GET /api/trainers
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50738 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50741 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50741 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50741 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50744 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50744 [200]: GET /api/classes?limit=10&q=%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D0%BA%D0%B5%D1%88%D0%B0
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50744 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50783 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50783 [200]: PATCH /api/trainers/2
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50783 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50826 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50826 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50826 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50850 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50850 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50850 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50859 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50859 [403]: POST /api/classes/2/book
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50859 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50863 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50863 [409]: POST /api/classes/4/book
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50863 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50865 Accepted
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50865 [404]: DELETE /api/classes/2/book
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50865 Closing
+[Wed Dec 23 23:59:52 2026] 127.0.0.1:50867 Accepted
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50867 [200]: POST /api/classes/2/book
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50867 Closing
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50871 Accepted
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50871 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50871 Closing
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50874 Accepted
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50874 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50874 Closing
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50877 Accepted
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50877 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50877 Closing
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50942 Accepted
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50942 [409]: POST /api/classes/2/book
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50942 Closing
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50973 Accepted
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50973 [200]: DELETE /api/classes/2/book
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50973 Closing
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50999 Accepted
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50999 [200]: GET /api/classes/2
+[Wed Dec 23 23:59:53 2026] 127.0.0.1:50999 Closing
+[Wed Dec 23 23:59:54 2026] 127.0.0.1:51151 Accepted
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51151 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51151 Closing
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51163 Accepted
+[Wed Dec 23 23:59:55 2026] МЕДЛЕННЫЙ ЗАПРОС POST /api/auth/login 507.84 ms SQL=3
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51163 [401]: POST /api/auth/login
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51163 Closing
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51258 Accepted
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51258 [401]: POST /api/auth/login
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51258 Closing
+[Wed Dec 23 23:59:55 2026] 127.0.0.1:51277 Accepted
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51277 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51277 Closing
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51289 Accepted
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51289 [200]: POST /api/auth/login
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51289 Closing
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51307 Accepted
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51307 [403]: GET /api/events
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51307 Closing
+[Wed Dec 23 23:59:56 2026] 127.0.0.1:51309 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51309 [403]: GET /api/events
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51309 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51311 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51311 [401]: GET /api/events
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51311 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51312 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51312 [201]: POST /api/classes
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51312 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51317 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51317 [200]: PATCH /api/classes/7
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51317 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51321 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51321 [204]: DELETE /api/classes/7
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51321 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51329 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51329 [404]: DELETE /api/classes/7
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51329 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51331 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51331 [422]: POST /api/classes
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51331 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51333 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51333 [201]: POST /api/trainers
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51333 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51337 Accepted
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51337 [200]: PATCH /api/trainers/4
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51337 Closing
+[Wed Dec 23 23:59:57 2026] 127.0.0.1:51341 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51341 [204]: DELETE /api/trainers/4
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51341 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51345 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51345 [200]: POST /api/classes/2/book
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51345 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51374 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51374 [200]: DELETE /api/classes/2/book
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51374 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51440 Accepted
+[Wed Dec 23 23:59:58 2026] Учебная ошибка
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51440 [500]: GET /api/debug/error
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51440 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51465 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51465 [200]: GET /api/events?type=class_updated&user_id=1&request_id=392ba9d472514335&limit=1
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51465 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51471 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51471 [200]: GET /api/events?from=2026-12-23&to=2026-12-23&sort=time&limit=1
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51471 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51483 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51483 [200]: GET /api/events?from=2026-12-23&to=2026-12-23&sort=time&limit=1&offset=1
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51483 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51486 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51486 [200]: GET /api/events?sort=-time&limit=1
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51486 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51488 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51488 [422]: GET /api/events?type=invalid
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51488 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51490 Accepted
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51490 [422]: GET /api/events?type%5B%5D=login
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51490 Closing
+[Wed Dec 23 23:59:58 2026] 127.0.0.1:51492 Accepted
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51492 [422]: GET /api/events?sort=bad
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51492 Closing
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51494 Accepted
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51494 [422]: GET /api/events?limit=0
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51494 Closing
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51496 Accepted
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51496 [422]: GET /api/events?offset=-1
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51496 Closing
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51498 Accepted
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51498 [422]: GET /api/events?from=2026-02-30
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51498 Closing
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51500 Accepted
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51500 [422]: GET /api/events?from=2026-04-01&to=2026-03-01
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51500 Closing
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51502 Accepted
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51502 [422]: GET /api/events?user_id=1%20OR%201=1
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51502 Closing
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51504 Accepted
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51504 [202]: POST /api/reports
+[Wed Dec 23 23:59:59 2026] 127.0.0.1:51504 Closing
+[Thu Dec 24 00:00:02 2026] 127.0.0.1:51613 Accepted
+[Thu Dec 24 00:00:02 2026] 127.0.0.1:51613 [200]: GET /api/reports/1/download
+[Thu Dec 24 00:00:02 2026] 127.0.0.1:51613 Closing
+[Thu Dec 24 00:00:02 2026] 127.0.0.1:51616 Accepted
+[Thu Dec 24 00:00:03 2026] Журнал событий: не удалось записать «login»: PDOException
+[Thu Dec 24 00:00:03 2026] 127.0.0.1:51616 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:03 2026] 127.0.0.1:51616 Closing
+[Thu Dec 24 00:00:03 2026] 127.0.0.1:51652 Accepted
+[Thu Dec 24 00:00:03 2026] 127.0.0.1:51652 [204]: POST /api/auth/logout
+[Thu Dec 24 00:00:03 2026] 127.0.0.1:51652 Closing
+[Thu Dec 24 00:00:04 2026] 127.0.0.1:51855 Accepted
+[Thu Dec 24 00:00:05 2026] 127.0.0.1:51855 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:05 2026] 127.0.0.1:51855 Closing
+[Thu Dec 24 00:00:05 2026] 127.0.0.1:51859 Accepted
+[Thu Dec 24 00:00:05 2026] 127.0.0.1:51859 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:05 2026] 127.0.0.1:51859 Closing
+[Thu Dec 24 00:00:05 2026] 127.0.0.1:51982 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51982 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51982 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51994 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51994 [401]: POST /api/classes/1/ai/summary
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51994 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51995 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51995 [200]: GET /api/ai/status
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51995 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51997 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51997 [403]: GET /api/ai/status
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:51997 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52003 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52003 [403]: POST /api/classes/1/ai/summary
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52003 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52026 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52026 [404]: POST /api/classes/9999/ai/summary
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52026 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52067 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52067 [200]: POST /api/classes/1/ai/summary
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52067 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52089 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52089 [200]: POST /api/classes/1/ai/summary
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52089 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52099 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52099 [200]: POST /api/ai/describe
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52099 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52107 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52107 [422]: POST /api/ai/describe
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52107 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52113 Accepted
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52113 [403]: POST /api/ai/describe
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52113 Closing
+[Thu Dec 24 00:00:06 2026] 127.0.0.1:52116 Accepted
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52116 [200]: POST /api/classes/1/ai/classify
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52116 Closing
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52120 Accepted
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52120 [200]: POST /api/classes/1/ai/preparation
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52120 Closing
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52125 Accepted
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52125 [200]: POST /api/ai/ask
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52125 Closing
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52130 Accepted
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52130 [200]: POST /api/ai/ask
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52130 Closing
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52143 Accepted
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52143 [200]: POST /api/ai/ask
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52143 Closing
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52148 Accepted
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52148 [200]: POST /api/classes/1/ai/summary
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52148 Closing
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52156 Accepted
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52156 [502]: POST /api/classes/1/ai/classify
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52156 Closing
+[Thu Dec 24 00:00:07 2026] 127.0.0.1:52160 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52160 [502]: POST /api/classes/1/ai/preparation
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52160 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52164 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52164 [502]: POST /api/classes/1/ai/summary
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52164 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52169 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52169 [200]: POST /api/ai/describe
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52169 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52173 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52173 [200]: POST /api/ai/describe
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52173 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52177 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52177 [429]: POST /api/ai/describe
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52177 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52181 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52181 [202]: POST /api/trainers/2/ai/summary
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52181 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52184 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52184 [200]: GET /api/ai/jobs/1
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52184 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52186 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52186 [403]: GET /api/ai/jobs/1
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52186 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52188 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52188 [403]: POST /api/trainers/2/ai/summary
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52188 Closing
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52190 Accepted
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52190 [403]: POST /api/trainers/1/ai/summary
+[Thu Dec 24 00:00:08 2026] 127.0.0.1:52190 Closing
+[Thu Dec 24 00:00:10 2026] 127.0.0.1:52332 Accepted
+[Thu Dec 24 00:00:10 2026] 127.0.0.1:52332 [200]: GET /api/ai/jobs/1
+[Thu Dec 24 00:00:10 2026] 127.0.0.1:52332 Closing
+[Thu Dec 24 00:00:10 2026] 127.0.0.1:52355 Accepted
+[Thu Dec 24 00:00:10 2026] 127.0.0.1:52355 [200]: GET /api/events?type=ai_request&limit=50
+[Thu Dec 24 00:00:10 2026] 127.0.0.1:52355 Closing
+[Thu Dec 24 00:00:20 2026] 127.0.0.1:53059 Accepted
+[Thu Dec 24 00:00:21 2026] 127.0.0.1:53059 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:21 2026] 127.0.0.1:53059 Closing
+[Thu Dec 24 00:00:21 2026] 127.0.0.1:53062 Accepted
+[Thu Dec 24 00:00:21 2026] 127.0.0.1:53062 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:21 2026] 127.0.0.1:53062 Closing
+[Thu Dec 24 00:00:21 2026] 127.0.0.1:53097 Accepted
+[Thu Dec 24 00:00:21 2026] 127.0.0.1:53097 [401]: GET /api/search?q=x
+[Thu Dec 24 00:00:21 2026] 127.0.0.1:53097 Closing
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53120 Accepted
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53120 [200]: GET /api/search?q=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53120 Closing
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53141 Accepted
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53141 [200]: GET /api/search?q=%D1%82%D1%80%D0%B5%D0%BD%D0%B5%D1%80%D0%BE%D0%B2%D0%BA%D0%B0
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53141 Closing
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53172 Accepted
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53172 [200]: GET /api/search?q=%D1%81%D0%BF%D0%B8%D0%BD%D0%B0%20%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%D1%8F
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53172 Closing
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53176 Accepted
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53176 [200]: GET /api/search?q=%D0%A1%D0%BC%D0%B8%D1%80%D0%BD%D0%BE%D0%B2%D0%B0
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53176 Closing
+[Thu Dec 24 00:00:22 2026] 127.0.0.1:53185 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53185 [200]: GET /api/search?q=%D0%BA%D0%BE%D1%80%D0%BF%D1%83%D1%81%D0%B0
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53185 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53189 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53189 [200]: GET /api/search?q=%D0%BD%D0%B5%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D1%83%D1%8E%D1%89%D0%B5%D0%B5%D1%81%D0%BB%D0%BE%D0%B2%D0%BE
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53189 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53193 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53193 [422]: GET /api/search?q=%20%20
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53193 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53195 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53195 [422]: GET /api/search?q=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0&limit=0
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53195 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53197 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53197 [422]: GET /api/search?q=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0&status=wrong
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53197 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53199 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53199 [422]: GET /api/search?q=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0&offset=-1
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53199 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53202 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53202 [422]: GET /api/search?q=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0&trainerId=x
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53202 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53207 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53207 [200]: GET /api/search?q=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8&status=active&trainerId=2&limit=1
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53207 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53215 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53215 [200]: GET /api/search?q=%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B8&status=active&trainerId=2&limit=1&offset=1
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53215 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53219 Accepted
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53219 [200]: GET /api/search?q=%D0%B9%D0%BE%D0%B3%D0%B0
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53219 Closing
+[Thu Dec 24 00:00:23 2026] 127.0.0.1:53223 Accepted
+[Thu Dec 24 00:00:24 2026] 127.0.0.1:53223 [403]: GET /api/search?q=%D0%B9%D0%BE%D0%B3%D0%B0&trainerId=1
+[Thu Dec 24 00:00:24 2026] 127.0.0.1:53223 Closing
+[Thu Dec 24 00:00:24 2026] 127.0.0.1:53225 Accepted
+[Thu Dec 24 00:00:24 2026] 127.0.0.1:53225 [201]: POST /api/classes
+[Thu Dec 24 00:00:24 2026] 127.0.0.1:53225 Closing
+[Thu Dec 24 00:00:24 2026] 127.0.0.1:53230 Accepted
+[Thu Dec 24 00:00:24 2026] 127.0.0.1:53230 [200]: GET /api/search?q=%D0%B0%D0%B3%D0%B0%D1%82%D0%BE%D0%B2%D1%8B%D0%B9
+[Thu Dec 24 00:00:24 2026] 127.0.0.1:53230 Closing
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53343 Accepted
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53343 [200]: GET /api/search?q=%D0%B0%D0%B3%D0%B0%D1%82%D0%BE%D0%B2%D1%8B%D0%B9
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53343 Closing
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53421 Accepted
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53421 [200]: PATCH /api/classes/7
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53421 Closing
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53457 Accepted
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53457 [200]: GET /api/search?q=%D0%B0%D0%B3%D0%B0%D1%82%D0%BE%D0%B2%D1%8B%D0%B9
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53457 Closing
+[Thu Dec 24 00:00:26 2026] 127.0.0.1:53471 Accepted
+[Thu Dec 24 00:00:27 2026] 127.0.0.1:53471 [200]: GET /api/search?q=%D0%BC%D0%B0%D0%BB%D0%B0%D1%85%D0%B8%D1%82%D0%BE%D0%B2%D1%8B%D0%B9
+[Thu Dec 24 00:00:27 2026] 127.0.0.1:53471 Closing
+[Thu Dec 24 00:00:29 2026] 127.0.0.1:53701 Accepted
+[Thu Dec 24 00:00:29 2026] 127.0.0.1:53701 [200]: GET /api/search?q=%D0%BC%D0%B0%D0%BB%D0%B0%D1%85%D0%B8%D1%82%D0%BE%D0%B2%D1%8B%D0%B9
+[Thu Dec 24 00:00:29 2026] 127.0.0.1:53701 Closing
+[Thu Dec 24 00:00:29 2026] 127.0.0.1:53705 Accepted
+[Thu Dec 24 00:00:29 2026] 127.0.0.1:53705 [200]: GET /api/search?q=%D0%B0%D0%B3%D0%B0%D1%82%D0%BE%D0%B2%D1%8B%D0%B9
+[Thu Dec 24 00:00:29 2026] 127.0.0.1:53705 Closing
+[Thu Dec 24 00:00:31 2026] 127.0.0.1:53719 Accepted
+[Thu Dec 24 00:00:31 2026] 127.0.0.1:53719 [200]: PATCH /api/trainers/1
+[Thu Dec 24 00:00:31 2026] 127.0.0.1:53719 Closing
+[Thu Dec 24 00:00:32 2026] 127.0.0.1:53904 Accepted
+[Thu Dec 24 00:00:33 2026] 127.0.0.1:53904 [200]: GET /api/search?q=%D0%98%D0%B7%D1%83%D0%BC%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0
+[Thu Dec 24 00:00:33 2026] 127.0.0.1:53904 Closing
+[Thu Dec 24 00:00:33 2026] 127.0.0.1:53908 Accepted
+[Thu Dec 24 00:00:33 2026] 127.0.0.1:53908 [200]: GET /api/search?q=%D0%98%D0%B7%D1%83%D0%BC%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0
+[Thu Dec 24 00:00:33 2026] 127.0.0.1:53908 Closing
+[Thu Dec 24 00:00:33 2026] 127.0.0.1:53912 Accepted
+[Thu Dec 24 00:00:33 2026] 127.0.0.1:53912 [200]: PATCH /api/trainers/1
+[Thu Dec 24 00:00:33 2026] 127.0.0.1:53912 Closing
+[Thu Dec 24 00:00:34 2026] 127.0.0.1:53965 Accepted
+[Thu Dec 24 00:00:34 2026] 127.0.0.1:53965 [204]: DELETE /api/classes/7
+[Thu Dec 24 00:00:34 2026] 127.0.0.1:53965 Closing
+[Thu Dec 24 00:00:36 2026] 127.0.0.1:53977 Accepted
+[Thu Dec 24 00:00:36 2026] 127.0.0.1:53977 [200]: GET /api/search?q=%D0%BC%D0%B0%D0%BB%D0%B0%D1%85%D0%B8%D1%82%D0%BE%D0%B2%D1%8B%D0%B9
+[Thu Dec 24 00:00:36 2026] 127.0.0.1:53977 Closing
+[Thu Dec 24 00:00:37 2026] 127.0.0.1:54225 Accepted
+[Thu Dec 24 00:00:38 2026] МЕДЛЕННЫЙ ЗАПРОС POST /api/auth/login 521.96 ms SQL=4
+[Thu Dec 24 00:00:38 2026] 127.0.0.1:54225 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:38 2026] 127.0.0.1:54225 Closing
+[Thu Dec 24 00:00:38 2026] 127.0.0.1:54228 Accepted
+[Thu Dec 24 00:00:38 2026] 127.0.0.1:54228 [401]: POST /api/auth/login
+[Thu Dec 24 00:00:38 2026] 127.0.0.1:54228 Closing
+[Thu Dec 24 00:00:38 2026] 127.0.0.1:54350 Accepted
+[Thu Dec 24 00:00:38 2026] 127.0.0.1:54350 [200]: GET /api/search?q=%D0%9F%D0%B8%D0%BB%D0%B0%D1%82%D0%B5%D1%81
+[Thu Dec 24 00:00:38 2026] 127.0.0.1:54350 Closing
+[Thu Dec 24 00:00:47 2026] 127.0.0.1:54758 Accepted
+[Thu Dec 24 00:00:47 2026] 127.0.0.1:54758 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:47 2026] 127.0.0.1:54758 Closing
+[Thu Dec 24 00:00:47 2026] 127.0.0.1:54802 Accepted
+[Thu Dec 24 00:00:47 2026] 127.0.0.1:54802 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:47 2026] 127.0.0.1:54802 Closing
+[Thu Dec 24 00:00:47 2026] 127.0.0.1:54877 Accepted
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:54877 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:54877 Closing
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:54907 Accepted
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:54907 [200]: POST /api/auth/login
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:54907 Closing
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:54999 Accepted
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:54999 [401]: GET /api/schedule
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:54999 Closing
+[Thu Dec 24 00:00:48 2026] 127.0.0.1:55000 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55000 [200]: GET /api/classes/2
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55000 Closing
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55003 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55003 [200]: GET /api/memberships/me
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55003 Closing
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55005 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55005 [403]: POST /api/classes/2/book
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55005 Closing
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55007 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55007 [200]: POST /api/classes/2/book
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55007 Closing
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55011 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55011 [409]: POST /api/classes/2/book
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55011 Closing
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55047 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55047 [200]: GET /api/trainer/classes/2/participants
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55047 Closing
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55096 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55096 [200]: DELETE /api/classes/2/book
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55096 Closing
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55137 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55137 [201]: POST /api/classes
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55137 Closing
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55152 Accepted
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55152 [200]: PATCH /api/classes/7
+[Thu Dec 24 00:00:49 2026] 127.0.0.1:55152 Closing
+[Thu Dec 24 00:00:53 2026] 127.0.0.1:55282 Accepted
+[Thu Dec 24 00:00:53 2026] 127.0.0.1:55282 [200]: GET /api/notifications
+[Thu Dec 24 00:00:53 2026] 127.0.0.1:55282 Closing
+[Thu Dec 24 00:00:53 2026] 127.0.0.1:55284 Accepted
+[Thu Dec 24 00:00:53 2026] 127.0.0.1:55284 [200]: GET /api/events?request_id=ac514df1c8c65199
+[Thu Dec 24 00:00:53 2026] 127.0.0.1:55284 Closing
+[Thu Dec 24 00:00:55 2026] 127.0.0.1:55502 Accepted
+[Thu Dec 24 00:00:55 2026] 127.0.0.1:55502 [200]: GET /api/search?q=%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F
+[Thu Dec 24 00:00:55 2026] 127.0.0.1:55502 Closing
+[Thu Dec 24 00:00:57 2026] 127.0.0.1:55530 Accepted
+[Thu Dec 24 00:00:57 2026] 127.0.0.1:55530 [200]: POST /api/classes/7/ai/summary
+[Thu Dec 24 00:00:57 2026] 127.0.0.1:55530 Closing
+[Thu Dec 24 00:00:57 2026] 127.0.0.1:55535 Accepted
+[Thu Dec 24 00:00:57 2026] 127.0.0.1:55535 [202]: POST /api/trainers/2/ai/summary
+[Thu Dec 24 00:00:57 2026] 127.0.0.1:55535 Closing
+[Thu Dec 24 00:00:59 2026] 127.0.0.1:55649 Accepted
+[Thu Dec 24 00:00:59 2026] 127.0.0.1:55649 [200]: GET /api/ai/jobs/1
+[Thu Dec 24 00:00:59 2026] 127.0.0.1:55649 Closing
+[Thu Dec 24 00:00:59 2026] 127.0.0.1:55651 Accepted
+[Thu Dec 24 00:00:59 2026] 127.0.0.1:55651 [202]: POST /api/reports
+[Thu Dec 24 00:00:59 2026] 127.0.0.1:55651 Closing
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55985 Accepted
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55985 [200]: GET /api/reports/1
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55985 Closing
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55987 Accepted
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55987 [200]: GET /api/reports/1/download
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55987 Closing
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55990 Accepted
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55990 [200]: GET /api/auth/me
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55990 Closing
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55993 Accepted
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55993 [200]: GET /api/auth/me
+[Thu Dec 24 00:01:02 2026] 127.0.0.1:55993 Closing
+[Thu Dec 24 00:01:15 2026] 127.0.0.1:56777 Accepted
+[Thu Dec 24 00:01:15 2026] 127.0.0.1:56777 [200]: GET /api/trainers/2/classes?limit=1
+[Thu Dec 24 00:01:15 2026] 127.0.0.1:56777 Closing
+[Thu Dec 24 00:01:15 2026] 127.0.0.1:56809 Accepted
+[Thu Dec 24 00:01:15 2026] 127.0.0.1:56809 [403]: POST /api/classes/1/ai/summary
+[Thu Dec 24 00:01:15 2026] 127.0.0.1:56809 Closing

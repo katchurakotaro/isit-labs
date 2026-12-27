@@ -1,0 +1,11 @@
+NAME                                  IMAGE                                 COMMAND                  SERVICE            CREATED          STATUS                    PORTS
+isit-lab16-check-app-1                isit-lab16-php                        "docker-php-entrypoi…"   app                2 seconds ago    Up 1 second               127.0.0.1:18941->8000/tcp
+isit-lab16-check-clickhouse-1         clickhouse/clickhouse-server:25.8.4   "/entrypoint.sh"         clickhouse         2 minutes ago    Up 2 minutes (healthy)    127.0.0.1:18124->8123/tcp
+isit-lab16-check-db-1                 postgres:16                           "docker-entrypoint.s…"   db                 10 minutes ago   Up 10 minutes (healthy)   127.0.0.1:15437->5432/tcp
+isit-lab16-check-grafana-1            grafana/grafana:11.3.0                "/run.sh"                grafana            2 minutes ago    Up 2 minutes              127.0.0.1:13001->3000/tcp
+isit-lab16-check-opensearch-1         opensearchproject/opensearch:2.17.1   "./opensearch-docker…"   opensearch         10 minutes ago   Up 10 minutes (healthy)   127.0.0.1:19202->9200/tcp
+isit-lab16-check-redis-1              redis:7                               "docker-entrypoint.s…"   redis              10 minutes ago   Up 10 minutes (healthy)   127.0.0.1:16384->6379/tcp
+isit-lab16-check-worker-1             isit-lab16-php                        "docker-php-entrypoi…"   worker             2 seconds ago    Up 1 second               
+isit-lab16-check-worker-analytics-1   isit-lab16-php                        "docker-php-entrypoi…"   worker-analytics   2 seconds ago    Up 1 second               
+isit-lab16-check-worker-reports-1     isit-lab16-php                        "docker-php-entrypoi…"   worker-reports     2 seconds ago    Up 1 second               
+isit-lab16-check-worker-search-1      isit-lab16-php                        "docker-php-entrypoi…"   worker-search      2 seconds ago    Up 2 seconds              
